@@ -11,7 +11,6 @@ HEADERS = {
     "Content-Type": "application/json",
 }
 
-
 def _curl(endpoint, data):
     """通用curl请求"""
     cmd = [
@@ -20,10 +19,9 @@ def _curl(endpoint, data):
     for k, v in HEADERS.items():
         cmd.extend(["-H", f"{k}: {v}"])
     cmd.extend(["-d", json.dumps(data)])
-    
+
     result = subprocess.run(cmd, capture_output=True, text=True)
     return json.loads(result.stdout)
-
 
 def search_note_by_title(title_keyword):
     """按标题搜索笔记"""
@@ -38,7 +36,6 @@ def search_note_by_title(title_keyword):
         return result.get("data", {}).get("search_note_infos", [])
     return []
 
-
 def append_doc(note_id, content):
     """短内容追加"""
     data = {
@@ -47,7 +44,6 @@ def append_doc(note_id, content):
         "content": content,
     }
     return _curl("append_doc", data)
-
 
 def push_note(note_id=None, content=None, content_cos_key=None):
     """智能推送（新建或追加）"""
@@ -58,12 +54,10 @@ def push_note(note_id=None, content=None, content_cos_key=None):
         data["content_cos_key"] = content_cos_key
     return _curl("push_note", data)
 
-
 def rename_note(note_id, title):
     """重命名笔记"""
     data = {"note_id": note_id, "title": title}
     return _curl("rename_note", data)
-
 
 def export_note(note_id, format=1):
     """导出笔记内容，返回下载链接"""
@@ -73,7 +67,6 @@ def export_note(note_id, format=1):
         return result.get("data", {}).get("content_url")
     return None
 
-
 def list_notes(folder_id="", limit=20):
     """列出笔记"""
     data = {"folder_id": folder_id, "cursor": "", "limit": limit}
@@ -82,13 +75,10 @@ def list_notes(folder_id="", limit=20):
         return result.get("data", {}).get("note_book_list", [])
     return []
 
-
 def create_blank_weekly_note(week_range, folder_id):
     """创建空白周卡片笔记"""
     content = f"""# 📊 周盘点归档（卡片版）| {week_range}
-
 > 每周知识点（五维评分明细）全量归集 · 卡片化展示
-
 **统计概览**：共 0 条 | 待更新
 """
     data = {
@@ -100,7 +90,6 @@ def create_blank_weekly_note(week_range, folder_id):
     if result.get("code") == 0:
         return result.get("data", {}).get("note_id")
     return None
-
 
 def upload_to_cos(filepath):
     """上传文件到COS，返回cosKey"""
