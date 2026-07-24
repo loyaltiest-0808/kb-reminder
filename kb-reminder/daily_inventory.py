@@ -57,13 +57,15 @@ def send_feishu_notification(batch_date, count, avg_score, max_score, min_score,
         {"tag": "hr"}
     ]
 
-    # 前3条展示完整信息
+    # 前3条展示完整信息（v3.0格式：标签#前缀 + 关键词换行）
     for item in sorted_items[:3]:
+        tags_str = " ".join([f"#{t}" for t in item["tags"]])
+        kw_str = " ".join(item.get("keywords", [])[:4])
         elements.append({
             "tag": "div",
             "text": {
                 "tag": "lark_md",
-                "content": f"**{item['title']}**\n⭐ {item['total']} | {' / '.join(item['tags'])}"
+                "content": f"**{item['title']}**\n{item.get('broker', '')}｜{tags_str}\n🔑 {kw_str}\n⭐ 总分 {item['total']}/10"
             }
         })
 
@@ -154,7 +156,8 @@ def process_batch(items, batch_date=None):
         cards.append(card)
         total_scores.append(total)
         scores_summary.append({
-            "num": i, "title": clean_title, "tags": tags, "total": total, "summary": summary
+            "num": i, "title": clean_title, "broker": broker, "tags": tags, "total": total,
+            "summary": summary, "keywords": keywords
         })
 
     # 追加到周笔记
