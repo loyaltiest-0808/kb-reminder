@@ -1,3 +1,16 @@
+"""
+知识库三级归档系统 — 配置常量
+
+必需的环境变量（用于沙箱/GitHub Actions/腾讯云SCF）：
+  FEISHU_WEBHOOK    飞书机器人 Webhook（每日/周度卡片通知）
+  DEEPSEEK_API_KEY  DeepSeek API Key（可选，LLM增强评分）
+  IMA_OPENAPI_CLIENTID  IMA开放平台Client ID
+  IMA_OPENAPI_APIKEY    IMA开放平台API Key
+  GITHUB_TOKEN      GitHub Personal Access Token（代码推送 + workflow触发）
+
+注意：以上凭证不提交到代码仓库，通过环境变量注入。
+"""
+
 # ID常量
 KB_ID = "28RoKuOA8h1pcBxomcac8BUYQF0lqvuxeNQ1X3dtbu0="
 FOLDER_AUTO = "folder59c27fce58bc1de2"
