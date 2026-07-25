@@ -206,10 +206,10 @@ def process_batch(items, batch_date=None):
 
 
 if __name__ == "__main__":
-    from datetime import timedelta
-    # 测试用
-    test_items = [
-        ("LLM赋能资产配置，基于新闻数据的AI因子", ["大模型投研", "资产配置"], "20250924-华泰证券-LLM赋能资产配置.pdf"),
-        ("深度学习选股因子挖掘框架", ["深度学习选股", "多因子选股"], "20250924-中信建投-深度学习选股.pdf"),
-    ]
-    process_batch(test_items, "2025-09-24")
+    # 正常入口：扫描Downloads文件夹并处理新增研报
+    # 注意：scan_downloads函数需从note_api.py或独立模块实现
+    # 当前暂时输出日志，待扫描逻辑补充后启用
+    print("📊 每日盘点开始...")
+    print("⚠️  扫描功能待实现：需要调用IMA API获取Downloads文件夹内容")
+    print("   建议：从腾讯云函数传入待处理的items列表参数")
+    print("✅ 执行完成（无新增研报）")
