@@ -312,7 +312,7 @@ def random_review_one():
     # 五维评分
     dims, total = score_one(title, tags, keywords)
 
-    # 生成内容简介（200-300字）
+    # 生成内容简介（500字左右）
     review_content = generate_review_summary(title, broker, tags, dims)
 
     # 短摘要（用于展示）
@@ -333,7 +333,7 @@ def random_review_one():
 
 def generate_review_summary(title, broker, tags, dims=None):
     """
-    生成300-400字的深度内容简介
+    生成500字左右（400-600字）的深度内容简介
     优先使用 DeepSeek LLM 生成，fallback 到增强模板
     """
     tag_str = "、".join(tags) if tags else "金融"
@@ -353,20 +353,20 @@ def generate_review_summary(title, broker, tags, dims=None):
         if result and 250 <= len(result) <= 500:
             return result
 
-    # fallback：增强模板（300-400字）
+    # fallback：增强模板（500字左右）
     return _generate_template_fallback(title, broker, tag_str, best_dim_name, avg_score, dims, best_dim)
 
 
 def _generate_with_llm(title, broker, tag_str, best_dim_name, avg_score, api_key):
-    """调用 DeepSeek 生成300-400字深度内容简介"""
+    """调用 DeepSeek 生成500字左右深度内容简介"""
     prompt = (
-        "你是一名金融投研领域的专业分析师。请基于以下研报信息，撰写一篇300-400字的深度内容简介。\n\n"
+        "你是一名金融投研领域的专业分析师。请基于以下研报信息，撰写一篇深度内容简介。\n\n"
         "要求：\n"
         "1. 深入分析该研究的核心内容与方法论\n"
         "2. 不浮于表面，要有实质性的见解和推演\n"
         "3. 结合所属领域背景，点出研究的定位与价值\n"
         "4. 语言专业但不晦涩，有可读性\n"
-        "5. 字数严格控制在300-400字之间\n\n"
+        "5. 字数控制在400-600字之间\n\n"
         f"标题：{title}\n"
         f"出处：{broker}\n"
         f"所属领域：{tag_str}\n"
@@ -403,7 +403,7 @@ def _generate_with_llm(title, broker, tag_str, best_dim_name, avg_score, api_key
 
 
 def _generate_template_fallback(title, broker, tag_str, best_dim_name, avg_score, dims, best_dim):
-    """增强模板：生成300-400字的简介（DeepSeek不可用时的降级方案）"""
+    """增强模板：生成500字左右的简介（DeepSeek不可用时的降级方案）"""
     parts = []
     t_clean = title.replace(".pdf", "").replace(".PDF", "").replace("_纪要", "").strip()
 
@@ -454,7 +454,7 @@ def _generate_template_fallback(title, broker, tag_str, best_dim_name, avg_score
 
     full_text = "".join(parts)
 
-    # 控制在300-400字
+    # 控制在500字左右
     if len(full_text) > 410:
         cut = 380
         while cut < len(full_text) and cut < 410:
