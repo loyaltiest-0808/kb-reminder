@@ -38,12 +38,13 @@ def _api_call(endpoint, data):
         return {"code": -1, "error": result.stdout}
 
 def list_knowledge_folder(folder_id="", limit=200):
-    data = {"kb_id": KB_ID, "parent_folder_id": folder_id, "file_type": 0,
-            "cursor": "", "limit": limit, "sort": 2, "order": 2}
-    result = _api_call("knowledge/v1/list_knowledge_folder", data)
+    """获取知识库文件夹内容（正确API路径 openapi/wiki/v1/get_knowledge_list）"""
+    data = {"knowledge_base_id": KB_ID, "folder_id": folder_id,
+            "cursor": "", "limit": limit}
+    result = _api_call("wiki/v1/get_knowledge_list", data)
     if result.get("code") == 0:
-        return result.get("data", {}).get("knowledge_infos", [])
-    print(f"⚠️  list_knowledge_folder 失败")
+        return result.get("data", {}).get("knowledge_list", [])
+    print(f"⚠️  get_knowledge_list 失败: {result.get('message', '')}")
     return []
 
 def load_known_items():
@@ -116,7 +117,7 @@ def scan_whole_knowledge_base():
     for item in file_items:
         media_id = item["media_id"]
         if media_id not in known:
-            filename = item.get("name", "")
+            filename = item.get("title", "")
             broker, title = parse_filename(filename)
             tags = auto_tag_by_title(title)
             new_items.append({
