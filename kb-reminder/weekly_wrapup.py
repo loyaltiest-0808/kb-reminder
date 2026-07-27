@@ -258,12 +258,14 @@ def main():
 
     # 6. 写入月分析归档笔记
     print("📝 写入月分析归档笔记...")
-    month_label = f"{datetime.now().strftime('%Y年%m月')}"
+    month_label1 = datetime.now().strftime('%Y年%m月')    # 2026年07月
+    month_label2 = datetime.now().strftime('%Y年%-m月')   # 2026年7月 (无前导零)
     monthly_notes = list_notes(folder_id=FOLDER_MONTHLY_ARCHIVE, limit=50)
 
     target_note_id = None
     for n in monthly_notes:
-        if month_label in n.get("title", ""):
+        title = n.get("title", "")
+        if month_label1 in title or month_label2 in title:
             target_note_id = n["note_id"]
             break
 
@@ -274,7 +276,7 @@ def main():
         else:
             print(f"❌ 追加失败: {result}")
     else:
-        print(f"⚠️ 未找到 {month_label} 的月分析笔记")
+        print(f"⚠️ 未找到 {month_label1}/{month_label2} 的月分析笔记，报告仅本地记录")
 
     # 7. 飞书推送
     send_feishu_weekly(week_range, len(results), len(reports), results)
