@@ -25,26 +25,44 @@ IMA_OPENAPI_CLIENTID = os.environ.get("IMA_OPENAPI_CLIENTID", "")
 IMA_OPENAPI_APIKEY = os.environ.get("IMA_OPENAPI_APIKEY", "")
 
 def _api_call(endpoint, data):
+    """通用IMA OpenAPI调用（改进版：捕获stderr）"""
     API_BASE = "https://ima.qq.com/openapi"
-    cmd = ["curl", "-s", "-X", "POST", f"{API_BASE}/{endpoint}"]
+    url = f"{API_BASE}/{endpoint}"
+    cmd = ["curl", "-s", "-S", "-w", "\n%{http_code}", "--connect-timeout", "10", "--max-time", "20", "-X", "POST", url]
     cmd.extend(["-H", f"ima-openapi-clientid: {IMA_OPENAPI_CLIENTID}"])
     cmd.extend(["-H", f"ima-openapi-apikey: {IMA_OPENAPI_APIKEY}"])
     cmd.extend(["-H", "Content-Type: application/json"])
     cmd.extend(["-d", json.dumps(data, ensure_ascii=False)])
-    result = subprocess.run(cmd, capture_output=True, text=True)
+    result = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
     try:
-        return json.loads(result.stdout)
-    except:
-        return {"code": -1, "error": result.stdout}
+        # 提取最后一行HTTP状态码
+        lines = result.stdout.strip().rsplit('\n', 1)
+        body = lines[0] if len(lines) > 1 else result.stdout
+        http_code = lines[-1] if len(lines) > 1 else '?'
+        resp = json.loads(body)
+        if resp.get("code") != 0:
+            print(f"  API返回错误: code={resp.get('code')}, msg={resp.get('message','')}")
+            if result.stderr:
+                print(f"  curl stderr: {result.stderr[:200]}")
+        return resp
+    except Exception as e:
+        print(f"  curl调用失败: {e}")
+        print(f"  HTTP状态码: {http_code if 'http_code' in dir() else '?'}")
+        if result.stderr:
+            print(f"  curl stderr: {result.stderr[:300]}")
+        if result.stdout:
+            print(f"  curl stdout: {result.stdout[:200]}")
+        return {"code": -1, "error": str(e)}
 
 def list_knowledge_folder(folder_id="", limit=200):
     """获取知识库文件夹内容（正确API路径 openapi/wiki/v1/get_knowledge_list）"""
     data = {"knowledge_base_id": KB_ID, "folder_id": folder_id,
             "cursor": "", "limit": limit}
+    print(f"  📡 请求 wiki/v1/get_knowledge_list (folder_id={folder_id!r})")
     result = _api_call("wiki/v1/get_knowledge_list", data)
     if result.get("code") == 0:
         return result.get("data", {}).get("knowledge_list", [])
-    print(f"⚠️  get_knowledge_list 失败: {result.get('message', '')}")
+    print(f"⚠️  get_knowledge_list 失败: {result}")
     return []
 
 def load_known_items():
