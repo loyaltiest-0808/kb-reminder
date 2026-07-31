@@ -8,6 +8,7 @@
 import os
 import sys
 import json
+import time
 import random
 import subprocess
 from datetime import datetime, timedelta
@@ -52,16 +53,21 @@ def _api_call(endpoint, data):
             print(f"  curl stdout: {result.stdout[:200]}")
         return {"code": -1, "error": str(e)}
 
-def list_knowledge_folder(folder_id="", limit=200):
-    """获取知识库文件夹内容（正确API路径 openapi/wiki/v1/get_knowledge_list）"""
+def list_knowledge_folder(folder_id="", limit=50, cursor=""):
+    """获取知识库文件夹内容（正确API路径 openapi/wiki/v1/get_knowledge_list）
+    API limit 上限为 50，必须配合 cursor 分页
+    返回 (items, ok, error_msg, next_cursor, is_end)：ok=False 表示API调用失败（认证/网络等）"""
     data = {"knowledge_base_id": KB_ID, "folder_id": folder_id,
-            "cursor": "", "limit": limit}
-    print(f"  📡 请求 wiki/v1/get_knowledge_list (folder_id={folder_id!r})")
+            "cursor": cursor, "limit": limit}
+    print(f"  📡 请求 wiki/v1/get_knowledge_list (folder_id={folder_id!r}, cursor={cursor[:12]!r})")
     result = _api_call("wiki/v1/get_knowledge_list", data)
     if result.get("code") == 0:
-        return result.get("data", {}).get("knowledge_list", [])
+        resp_data = result.get("data", {})
+        return (resp_data.get("knowledge_list", []), True, "",
+                resp_data.get("next_cursor", ""), resp_data.get("is_end", True))
+    err_msg = f"code={result.get('code')}, msg={result.get('message') or result.get('msg') or ''}"
     print(f"⚠️  get_knowledge_list 失败: {result}")
-    return []
+    return [], False, err_msg, "", True
 
 def load_known_items():
     if os.path.exists(KNOWN_ITEMS_FILE):
@@ -109,6 +115,61 @@ def auto_tag_by_title(title):
             matched.append(tag)
     return matched[:3] if matched else ["量化综合"]
 
+
+def auto_tag(title, broker=""):
+    """自动打标签（与手动入库规则对齐）：
+    优先 DeepSeek LLM 语义分类（1-3个标签，从20个标签体系中选择）→ 失败降级关键词匹配"""
+    deepseek_key = os.environ.get("DEEPSEEK_API_KEY", "")
+    if not deepseek_key:
+        print("  ⚙️  DEEPSEEK_API_KEY 未配置，降级关键词匹配")
+        return auto_tag_by_title(title)
+    try:
+        result = _classify_tags_with_llm(title, broker, deepseek_key)
+        if result:
+            print(f"  🤖 LLM语义分类: {title[:24]}... → {result}")
+            return result
+    except Exception as e:
+        print(f"  ⚠️  LLM分类失败: {e}，降级关键词匹配")
+    return auto_tag_by_title(title)
+
+
+def _classify_tags_with_llm(title, broker, api_key):
+    """调用 DeepSeek 从20个标签中选出1-3个语义匹配的标签"""
+    tag_list_str = "、".join(sorted(TAG_BASE.keys()))
+    prompt = (
+        "你是一名金融投研领域的知识库管理员。请根据以下研报标题，从给定的标签体系中选出最匹配的1-3个标签。\n\n"
+        f"可用标签（只能从以下选择，不得自创）：{tag_list_str}\n\n"
+        f"标题：{title}\n"
+        f"出处：{broker}\n\n"
+        "要求：\n"
+        "1. 只输出标签名，多个标签用顿号（、）分隔，不要输出任何解释或符号\n"
+        "2. 选1-3个，按匹配度从高到低排列\n"
+        "3. 标题属于金融工程/量化研究主题但无法精确匹配时，输出：量化综合\n"
+        "4. 标题明显属于AI工具/编程/Agent等非金融主题时，选择：AI编程工具\n\n"
+        "输出示例：量价因子、择时策略"
+    )
+    payload = json.dumps({
+        "model": "deepseek-chat",
+        "messages": [{"role": "user", "content": prompt}],
+        "max_tokens": 60,
+        "temperature": 0.1,
+    }).encode("utf-8")
+    req = urllib_request.Request(
+        "https://api.deepseek.com/v1/chat/completions",
+        data=payload, method="POST"
+    )
+    req.add_header("Content-Type", "application/json")
+    req.add_header("Authorization", f"Bearer {api_key}")
+    with urllib_request.urlopen(req, timeout=30) as resp:
+        result = json.loads(resp.read().decode("utf-8"))
+    content = result.get("choices", [{}])[0].get("message", {}).get("content", "").strip()
+    if not content:
+        return None
+    # 解析：按顿号/逗号/空格分割，过滤只保留合法标签
+    parts = [p.strip() for p in content.replace("，", "、").split("、") if p.strip()]
+    valid = [p for p in parts if p in TAG_BASE][:3]
+    return valid if valid else None
+
 def get_broker_from_title(title):
     """从文件标题提取出处/券商"""
     for pattern, full_name in BROKER_MAP.items():
@@ -120,40 +181,56 @@ def get_broker_from_title(title):
         return parts[1]
     return "知识库"
 
-def scan_whole_knowledge_base():
+def scan_untagged_items():
+    """全库递归扫描（cursor 分页），找出所有未打标签的文件条目
+    判定规则与手动入库一致：tags 为空 = 待处理（不再依赖 known_items.json）
+    返回 (items, scan_ok, scan_error)：scan_ok=False 表示API调用失败（非"真无新增"）"""
     print("🔍 开始全库扫描...")
     all_items = []
     folders_to_scan = [""]
+    seen_folders = set()
+    scan_ok = True
+    scan_errors = []
 
     for folder_id in folders_to_scan:
-        items = list_knowledge_folder(folder_id, limit=500)
-        for item in items:
-            item["_scanned_folder"] = folder_id
-            all_items.append(item)
-            if item.get("media_type") == 99:
-                folders_to_scan.append(item["media_id"])
+        if folder_id in seen_folders:
+            continue
+        seen_folders.add(folder_id)
+        cursor = ""
+        while True:
+            items, ok, err, next_cursor, is_end = list_knowledge_folder(folder_id, limit=50, cursor=cursor)
+            if not ok:
+                scan_ok = False
+                scan_errors.append(err)
+                break
+            for item in items:
+                item["_scanned_folder"] = folder_id
+                all_items.append(item)
+                if item.get("media_type") == 99:
+                    folders_to_scan.append(item["media_id"])
+            if is_end or not next_cursor:
+                break
+            cursor = next_cursor
 
     print(f"   全库总计: {len(all_items)} 条")
     file_items = [item for item in all_items if item.get("media_type") != 99]
     print(f"   文件数量: {len(file_items)} 条")
 
-    known = load_known_items()
-    print(f"   已知条目: {len(known)} 条")
+    untagged = [item for item in file_items if not item.get("tags")]
+    print(f"   未打标签: {len(untagged)} 条")
 
-    new_items = []
-    for item in file_items:
-        media_id = item["media_id"]
-        if media_id not in known:
-            filename = item.get("title", "")
-            broker, title = parse_filename(filename)
-            tags = auto_tag_by_title(title)
-            new_items.append({
-                "media_id": media_id, "filename": filename,
-                "title": title, "broker": broker, "tags": tags
-            })
+    pending_items = []
+    for item in untagged:
+        filename = item.get("title", "")
+        broker, title = parse_filename(filename)
+        tags = auto_tag(title, broker)
+        pending_items.append({
+            "media_id": item["media_id"], "filename": filename,
+            "title": title, "broker": broker, "tags": tags
+        })
 
-    print(f"   ✅ 新增识别: {len(new_items)} 条")
-    return new_items
+    print(f"   ✅ 待处理识别: {len(pending_items)} 条")
+    return pending_items, scan_ok, "; ".join(scan_errors)
 
 def parse_filename(filename):
     clean_name = filename.replace(".pdf", "").replace(".PDF", "")
@@ -212,6 +289,43 @@ def get_current_week_note():
             f.write(note_id)
     return note_id
 
+def tag_item_in_kb(media_id, tag):
+    """给知识库条目打真实标签（与手动入库 tag_add 规则一致）
+    返回 True/False；标签不存在时自动创建，重复打不报错"""
+    data = {
+        "knowledge_base_id": KB_ID,
+        "item_id": media_id,
+        "tag_name": tag,
+    }
+    result = _api_call("wiki/v1/tag_add", data)
+    return result.get("code") == 0
+
+
+def apply_tags_to_kb(items):
+    """批量写入真实标签到知识库（v4.0.2 新增）
+    - 与手动入库SOP的 tag_add 一致
+    - 0.3s 间隔防频控
+    - 失败不阻断入库（打印警告，可后续补打）"""
+    print("🏷️  写入真实标签到知识库...")
+    ok_count = fail_count = 0
+    for item in items:
+        media_id = item.get("media_id", "")
+        if not media_id:
+            continue
+        for tag in item.get("tags", []):
+            ok = tag_item_in_kb(media_id, tag)
+            if ok:
+                ok_count += 1
+                print(f"  ✅ tag_add: {item['title'][:22]}... → #{tag}")
+            else:
+                fail_count += 1
+                print(f"  ❌ tag_add失败: {item['title'][:22]}... → #{tag}")
+            time.sleep(0.3)
+    print(f"  📊 标签写入完成: 成功 {ok_count} 条, 失败 {fail_count} 条")
+    if fail_count:
+        print("  ⚠️  部分标签写入失败（不影响入库，可后续补打）")
+
+
 def process_batch(items, batch_date=None):
     if batch_date is None:
         batch_date = datetime.now().strftime("%Y-%m-%d")
@@ -240,6 +354,9 @@ def process_batch(items, batch_date=None):
         print(f"❌ 追加到周笔记失败")
         return False
     print(f"✅ 已追加 {len(items)} 张卡片到周笔记")
+
+    # v4.0.2: 同步写入真实标签到知识库（与手动入库SOP对齐）
+    apply_tags_to_kb(items)
 
     avg_score = round(sum(total_scores) / len(total_scores), 2)
     max_score = max(total_scores)
@@ -303,8 +420,8 @@ def random_review_one():
     print(f"\n🎲 随机抽中: {title}")
     print(f"   出处: {broker} | media_id: {media_id[:24]}...")
 
-    # 自动打标签
-    tags = auto_tag_by_title(title)
+    # 自动打标签（LLM语义分类→降级关键词匹配，与入库链路一致）
+    tags = auto_tag(title, broker)
 
     # 提取关键词
     keywords = extract_keywords(title)
@@ -475,10 +592,11 @@ def _generate_template_fallback(title, broker, tag_str, best_dim_name, avg_score
     return full_text
 
 
-def send_feishu_review(item):
+def send_feishu_review(item, scan_warn=None):
     """
     推送随机回顾卡片到飞书
     item 包含: title, broker, tags, keywords, dims, total, review_content
+    scan_warn: 可选，扫描异常警示文案（如"⚠️ 全库扫描失败..."），显示在卡片顶部
     """
     if not FEISHU_WEBHOOK:
         print("⚠️  FEISHU_WEBHOOK 未配置，跳过推送")
@@ -496,8 +614,14 @@ def send_feishu_review(item):
     tags_str = " ".join([f"#{t}" for t in tags])
     kw_str = " ".join(keywords[:5]) if keywords else "无"
 
+    # 扫描异常警示（置顶显示）
+    warn_block = ""
+    if scan_warn:
+        warn_block = f"{scan_warn}\\n\\n"
+
     # 格式化工整的回顾卡片
     content = (
+        f"{warn_block}"
         f"📚 **知识库随机回顾** — {today}\\n\\n"
         f"📄 **标题**：{title}\\n"
         f"🏢 **出处**：{broker}\\n\\n"
@@ -536,13 +660,55 @@ def send_feishu_review(item):
 
 # ========== 主入口 ==========
 
-if __name__ == "__main__":
-    print("📊 每日盘点开始...")
-    new_items = scan_whole_knowledge_base()
+# 保护阈值：daily 模式待处理条目超过该值，判定为"存量未补打"，降级只打标签不追加周笔记
+BACKFILL_THRESHOLD = 20
 
-    if not new_items:
-        # 🔄 v3.0.2 新增：无新增→随机回顾一条并推送
-        print("📭 今日无新增研报，进入随机回顾模式")
+
+def run_backfill():
+    """方案C：手动标签补打命令（python3 daily_inventory.py --backfill）
+    全库无标签条目 → 分类 → tag_add 写入
+    明确不做：评分/周笔记追加/日报推送（避免污染周归档）"""
+    print("🏷️  知识库标签补打（backfill）开始...")
+    pending, scan_ok, scan_error = scan_untagged_items()
+    if not scan_ok:
+        print(f"❌ 全库扫描失败: {scan_error}")
+        sys.exit(1)
+    if not pending:
+        print("✅ 全部条目已有标签，无需补打")
+        return
+    print(f"📊 待补打: {len(pending)} 条（仅打标签，不追加周笔记/不推日报）")
+    for it in pending[:8]:
+        print(f"  - {it['title'][:42]} | {it['broker']} | {it['tags']}")
+    if len(pending) > 8:
+        print(f"  ... 等 {len(pending)} 条")
+    apply_tags_to_kb(pending)
+    print("✅ backfill 完成")
+
+
+def main():
+    # 方案C：手动补打命令
+    if "--backfill" in sys.argv[1:]:
+        run_backfill()
+        return
+
+    print("📊 每日盘点开始...")
+    pending_items, scan_ok, scan_error = scan_untagged_items()
+
+    # 扫描失败 → 随机回顾兜底 + 卡片置顶警示
+    if not scan_ok:
+        print(f"⚠️  全库扫描失败（{scan_error}），进入随机回顾兜底")
+        review_item = random_review_one()
+        if review_item:
+            send_feishu_review(review_item, scan_warn=f"⚠️ 全库扫描失败（{scan_error}），以下为随机回顾兜底")
+            print("✅ 随机回顾已推送")
+        else:
+            print("⚠️  无法获取回顾条目，跳过")
+        print("✅ 执行完成")
+        sys.exit(0)
+
+    # 无待处理 → 正常随机回顾
+    if not pending_items:
+        print("📭 今日无待处理条目，进入随机回顾模式")
         review_item = random_review_one()
         if review_item:
             send_feishu_review(review_item)
@@ -552,16 +718,29 @@ if __name__ == "__main__":
         print("✅ 执行完成")
         sys.exit(0)
 
-    # ✅ 有新增→正常入库流程
+    # 保护：待处理过多 → 存量未补打，降级仅打标签（不追加周笔记/不推日报）
+    if len(pending_items) > BACKFILL_THRESHOLD:
+        print(f"⚠️  待处理条目过多（{len(pending_items)}条 > {BACKFILL_THRESHOLD}），判定为存量未补打")
+        print("   降级：仅补打标签，不追加周笔记/不推日报")
+        print(f"   提示：可手动运行 python3 daily_inventory.py --backfill 补打")
+        apply_tags_to_kb(pending_items)
+        print("✅ 执行完成（降级模式）")
+        sys.exit(0)
+
+    # ✅ 正常入库流程
     batch_date = datetime.now().strftime("%Y-%m-%d")
     print(f"📅 当前批次日期: {batch_date}")
 
-    success = process_batch(new_items, batch_date)
+    success = process_batch(pending_items, batch_date)
 
     if success:
-        media_ids = [item["media_id"] for item in new_items]
+        media_ids = [item["media_id"] for item in pending_items]
         save_known_items(media_ids)
         print("✅ 全部完成！")
     else:
         print("❌ 处理失败")
         sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
