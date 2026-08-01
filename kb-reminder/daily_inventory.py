@@ -251,11 +251,15 @@ def send_feishu_notification(batch_date, count, avg_score, max_score, scores_sum
         print("⚠️  FEISHU_WEBHOOK 未配置")
         return
     sorted_items = sorted(scores_summary, key=lambda x: -x["total"])
-    elements = [{"tag": "div", "text": {"tag": "lark_md", "content": f"📊 **批次 {batch_date}**\\n新增研报 {count} 条 | 平均分 {avg_score} | 最高 {max_score}"}}, {"tag": "hr"}]
+    # v4.1.1: 多div结构 + 真实换行（修复字面\n不换行问题）
+    elements = [
+        {"tag": "div", "text": {"tag": "lark_md", "content": f"📊 **批次 {batch_date}**\n新增研报 {count} 条 | 平均分 {avg_score} | 最高 {max_score}"}},
+        {"tag": "hr"},
+    ]
     for item in sorted_items[:3]:
         tags_str = " ".join([f"#{t}" for t in item["tags"]])
         kw_str = " ".join(item.get("keywords", [])[:4])
-        elements.append({"tag": "div", "text": {"tag": "lark_md", "content": f"**{item['title']}**\\n{item.get('broker', '')}｜{tags_str}\\n🔑 {kw_str}\\n⭐ 总分 {item['total']}/10"}})
+        elements.append({"tag": "div", "text": {"tag": "lark_md", "content": f"⭐ **{item['total']}/10** {item['title']}\n{item.get('broker', '')}｜{tags_str}\n🔑 {kw_str}"}})
     if count > 3:
         elements.append({"tag": "div", "text": {"tag": "lark_md", "content": f"... 等 {count} 条研报已归档"}})
     msg = {"msg_type": "interactive", "card": {"header": {"title": {"tag": "plain_text", "content": f"📊 知识库每日盘点 - {batch_date}"}, "template": "blue"}, "elements": elements}}
@@ -594,7 +598,7 @@ def _generate_template_fallback(title, broker, tag_str, best_dim_name, avg_score
 
 def send_feishu_review(item, scan_warn=None):
     """
-    推送随机回顾卡片到飞书
+    推送随机回顾卡片到飞书（v4.1.1: 多div结构 + 真实换行，修复字面\\n不换行）
     item 包含: title, broker, tags, keywords, dims, total, review_content
     scan_warn: 可选，扫描异常警示文案（如"⚠️ 全库扫描失败..."），显示在卡片顶部
     """
@@ -614,28 +618,34 @@ def send_feishu_review(item, scan_warn=None):
     tags_str = " ".join([f"#{t}" for t in tags])
     kw_str = " ".join(keywords[:5]) if keywords else "无"
 
+    elements = []
+
     # 扫描异常警示（置顶显示）
-    warn_block = ""
     if scan_warn:
-        warn_block = f"{scan_warn}\\n\\n"
+        elements.append({"tag": "div", "text": {"tag": "lark_md", "content": f"⚠️ {scan_warn}"}})
+        elements.append({"tag": "hr"})
 
-    # 格式化工整的回顾卡片
-    content = (
-        f"{warn_block}"
-        f"📚 **知识库随机回顾** — {today}\\n\\n"
-        f"📄 **标题**：{title}\\n"
-        f"🏢 **出处**：{broker}\\n\\n"
-        f"⭐ **评分**：{total}/10"
-        f"（深{dims['depth']} | 数{dims['data']} | 逻{dims['logic']} | 实{dims['practical']} | 创{dims['innovation']}）\\n"
-        f"🏷️ **归类**：{tags_str}\\n"
-        f"🔑 **关键词**：{kw_str}\\n\\n"
-        f"📝 **内容简介**：\\n"
-        f"{review_content}\\n\\n"
-        f"---\\n"
-        f"📊 今日无新增研报，这条回顾帮你温故知新"
-    )
+    # 标题 + 出处
+    elements.append({"tag": "div", "text": {"tag": "lark_md", "content": f"📄 **{title}**\n🏢 {broker}"}})
+    elements.append({"tag": "hr"})
 
-    elements = [{"tag": "div", "text": {"tag": "lark_md", "content": content}}]
+    # 评分 + 归类 + 关键词
+    elements.append({"tag": "div", "text": {"tag": "lark_md", "content": (
+        f"⭐ **{total}/10**（深{dims['depth']} | 数{dims['data']} | 逻{dims['logic']} | 实{dims['practical']} | 创{dims['innovation']}）\n"
+        f"🏷️ {tags_str}\n"
+        f"🔑 {kw_str}"
+    )}})
+    elements.append({"tag": "hr"})
+
+    # 内容简介（完整展示，不截断）
+    elements.append({"tag": "div", "text": {"tag": "lark_md", "content": f"📝 **内容简介**：\n{review_content}"}})
+    elements.append({"tag": "hr"})
+
+    # 底部说明（扫描失败时文案不同）
+    bottom = "📊 今日无新增研报，这条回顾帮你温故知新"
+    if scan_warn:
+        bottom = "⚠️ 扫描异常，本次为随机回顾兜底"
+    elements.append({"tag": "div", "text": {"tag": "lark_md", "content": bottom}})
 
     msg = {
         "msg_type": "interactive",
