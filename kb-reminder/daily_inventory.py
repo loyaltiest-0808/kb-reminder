@@ -19,6 +19,7 @@ from config.constants import FOLDER_WEEKLY_ARCHIVE, NOTE_DAILY_LOG, BROKER_MAP, 
 
 STATE_FILE = "state/current_week_note_id"
 KNOWN_ITEMS_FILE = "state/known_items.json"
+REVIEWED_FILE = "state/reviewed_media_ids.json"
 KB_INDEX_FILE = "kb_index.json"
 FEISHU_WEBHOOK = os.environ.get("FEISHU_WEBHOOK", "")
 IMA_OPENAPI_CLIENTID = os.environ.get("IMA_OPENAPI_CLIENTID", "")
@@ -216,6 +217,9 @@ def scan_untagged_items():
     file_items = [item for item in all_items if item.get("media_type") != 99]
     print(f"   文件数量: {len(file_items)} 条")
 
+    # 扫描成功即同步索引，确保新增内容及时进入随机回顾池
+    sync_kb_index(file_items)
+
     untagged = [item for item in file_items if not item.get("tags")]
     print(f"   未打标签: {len(untagged)} 条")
 
@@ -382,6 +386,69 @@ def process_batch(items, batch_date=None):
 
 # ========== v3.0.2 新增：随机回顾功能 ==========
 
+def sync_kb_index(file_items):
+    """把本次全库扫描结果同步进 kb_index.json（v1.2）
+    - 确保新上传的文件及时进入随机回顾池（无需手工重建索引）
+    - 电子书（tags 含「书籍」）不纳入研报回顾池
+    - 返回新增条目数
+    """
+    try:
+        old_ids = set()
+        if os.path.exists(KB_INDEX_FILE):
+            try:
+                with open(KB_INDEX_FILE, "r", encoding="utf-8") as f:
+                    old_ids = {r.get("media_id") for r in json.load(f).get("reports", [])}
+            except Exception:
+                old_ids = set()
+
+        reports = []
+        for it in file_items:
+            tags = it.get("tags") or []
+            if "书籍" in tags:
+                continue
+            if not it.get("media_id"):
+                continue
+            reports.append({
+                "title": it.get("title", ""),
+                "media_id": it.get("media_id", ""),
+                "media_type": it.get("media_type"),
+                "tags": tags,
+            })
+
+        new_ids = {r["media_id"] for r in reports}
+        added = len(new_ids - old_ids)
+        index = {
+            "version": "1.2",
+            "generated_at": datetime.now().strftime("%Y-%m-%d"),
+            "total": len(reports),
+            "reports": reports,
+        }
+        with open(KB_INDEX_FILE, "w", encoding="utf-8") as f:
+            json.dump(index, f, indent=2, ensure_ascii=False)
+        print(f"🔄 索引已同步: {len(reports)} 条研报（本次新增 {added} 条）")
+        return added
+    except Exception as e:
+        print(f"⚠️  索引同步失败: {e}")
+        return 0
+
+
+def load_reviewed_ids():
+    """加载已回顾 media_id（用于全库轮巡去重）"""
+    if os.path.exists(REVIEWED_FILE):
+        try:
+            with open(REVIEWED_FILE, "r", encoding="utf-8") as f:
+                return set(json.load(f))
+        except Exception:
+            return set()
+    return set()
+
+
+def save_reviewed_ids(ids):
+    os.makedirs(os.path.dirname(REVIEWED_FILE), exist_ok=True)
+    with open(REVIEWED_FILE, "w", encoding="utf-8") as f:
+        json.dump(sorted(ids), f, indent=2, ensure_ascii=False)
+
+
 def load_kb_index():
     """加载本地知识库索引（kb_index.json）"""
     if not os.path.exists(KB_INDEX_FILE):
@@ -411,8 +478,23 @@ def random_review_one():
     if not reports:
         return None
 
+    # 只回顾研报（排除电子书）
+    reports = [r for r in reports if "书籍" not in (r.get("tags") or [])]
+    if not reports:
+        return None
+
+    # 全库轮巡：优先抽未回顾过的；全部轮完后提示并开启新一轮
+    reviewed = load_reviewed_ids()
+    pool = [r for r in reports if r.get("media_id") not in reviewed]
+    round_completed = False
+    if not pool:
+        round_completed = True
+        reviewed = set()
+        pool = reports
+        print(f"🔄 全库 {len(reports)} 条已全部回顾一轮，开启新一轮随机")
+
     # 随机选一条
-    chosen = random.choice(reports)
+    chosen = random.choice(pool)
     raw_title = chosen.get("title", "")
     media_id = chosen.get("media_id", "")
     media_type = chosen.get("media_type", 0)
@@ -439,6 +521,12 @@ def random_review_one():
     # 短摘要（用于展示）
     short_summary = review_content[:80] + "..." if len(review_content) > 80 else review_content
 
+    # 记录已回顾（全库轮巡去重）
+    if media_id:
+        reviewed.add(media_id)
+        save_reviewed_ids(reviewed)
+        print(f"   轮巡进度: {len(reviewed)}/{len(reports)}")
+
     return {
         "title": title,
         "media_id": media_id,
@@ -449,6 +537,8 @@ def random_review_one():
         "total": total,
         "summary": short_summary,
         "review_content": review_content,
+        "round_completed": round_completed,
+        "round_total": len(reports),
     }
 
 
@@ -625,6 +715,11 @@ def send_feishu_review(item, scan_warn=None):
         elements.append({"tag": "div", "text": {"tag": "lark_md", "content": f"⚠️ {scan_warn}"}})
         elements.append({"tag": "hr"})
 
+    # 全库轮巡完成提示
+    if item.get("round_completed"):
+        elements.append({"tag": "div", "text": {"tag": "lark_md", "content": f"🔄 **全库轮巡完成**：{item.get('round_total', 0)} 条已全部回顾一轮，现开启新一轮随机回顾。"}})
+        elements.append({"tag": "hr"})
+
     # 标题 + 出处
     elements.append({"tag": "div", "text": {"tag": "lark_md", "content": f"📄 **{title}**\n🏢 {broker}"}})
     elements.append({"tag": "hr"})
@@ -668,6 +763,36 @@ def send_feishu_review(item, scan_warn=None):
         print(f"⚠️ 飞书推送失败: {e}")
 
 
+def send_feishu_alert(reason):
+    """扫描/入库失败告警（红色卡片）"""
+    if not FEISHU_WEBHOOK:
+        print("⚠️  FEISHU_WEBHOOK 未配置，跳过告警")
+        return
+    now = datetime.now().strftime("%Y-%m-%d %H:%M")
+    elements = [
+        {"tag": "div", "text": {"tag": "lark_md", "content": f"**失败时间**：{now}\n**失败原因**：{reason}"}},
+        {"tag": "hr"},
+        {"tag": "div", "text": {"tag": "lark_md", "content": (
+            "全库扫描未完成，本次**未执行入库与回顾**。\n\n"
+            "**排查建议**：\n"
+            "1. 检查 GitHub Secrets 的 `IMA_OPENAPI_CLIENTID` / `IMA_OPENAPI_APIKEY` 是否有效\n"
+            "2. 确认知识库 kb_id 是否为最新格式（ima_kb_XXXXXXXX）\n"
+            "3. 查看 Actions 运行日志定位具体接口错误"
+        )}},
+    ]
+    msg = {"msg_type": "interactive", "card": {
+        "header": {"title": {"tag": "plain_text", "content": "🚨 知识库每日盘点失败"}, "template": "red"},
+        "elements": elements}}
+    data = json.dumps(msg).encode("utf-8")
+    req = urllib_request.Request(FEISHU_WEBHOOK, data=data, method="POST")
+    req.add_header("Content-Type", "application/json")
+    try:
+        with urllib_request.urlopen(req, timeout=10) as resp:
+            print("🚨 飞书告警已发送")
+    except Exception as e:
+        print(f"⚠️ 飞书告警发送失败: {e}")
+
+
 # ========== 主入口 ==========
 
 # 保护阈值：daily 模式待处理条目超过该值，判定为"存量未补打"，降级只打标签不追加周笔记
@@ -704,17 +829,12 @@ def main():
     print("📊 每日盘点开始...")
     pending_items, scan_ok, scan_error = scan_untagged_items()
 
-    # 扫描失败 → 随机回顾兜底 + 卡片置顶警示
+    # 扫描失败 → 红色告警 + 非零退出（避免 Actions 伪成功）
     if not scan_ok:
-        print(f"⚠️  全库扫描失败（{scan_error}），进入随机回顾兜底")
-        review_item = random_review_one()
-        if review_item:
-            send_feishu_review(review_item, scan_warn=f"⚠️ 全库扫描失败（{scan_error}），以下为随机回顾兜底")
-            print("✅ 随机回顾已推送")
-        else:
-            print("⚠️  无法获取回顾条目，跳过")
-        print("✅ 执行完成")
-        sys.exit(0)
+        print(f"❌ 全库扫描失败（{scan_error}）")
+        send_feishu_alert(scan_error or "全库扫描失败（未知原因）")
+        print("❌ 执行终止：已发送告警")
+        sys.exit(1)
 
     # 无待处理 → 正常随机回顾
     if not pending_items:
