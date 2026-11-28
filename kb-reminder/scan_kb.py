@@ -28,7 +28,7 @@ from urllib import request as urllib_request
 from urllib.error import URLError, HTTPError
 
 # ============ 配置 ============
-KB_ID = "28RoKuOA8h1pcBxomcac8BUYQF0lqvuxeNQ1X3dtbu0="
+KB_ID = "ima_kb_iblGNrpx"
 API_URL = "https://ima.qq.com/openapi/wiki/v1/get_knowledge_list"
 LIMIT = 50  # 每次请求最大条数
 
