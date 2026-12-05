@@ -1,6 +1,3248 @@
 {
   "version": "1.2",
-  "generated_at": "2026-12-05",
-  "total": 0,
-  "reports": []
+  "generated_at": "2026-11-28",
+  "total": 367,
+  "reports": [
+    {
+      "title": "论文复现 | 普林斯顿 x 蚂蚁：自进化量化研究智能体系统AQuA",
+      "media_id": "wechatarticle_d3009b169cb6c0cabd4be534b6f12c8f_3f66aaaa6160c2a41cc9d4bf721ab81d",
+      "media_type": 6,
+      "tags": [
+        "大模型投研",
+        "量化综合",
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "知识分享：量化-端到端解析_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_6af4c0e08a701c6c8a16fe57cdd82d43001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "K线图里藏着什么新信息吗？——图像模型收益预测优势的来源分解",
+      "media_id": "wechatarticle_d3009b169cb6c0cabd4be534b6f12c8f_b15993c40f8f2ad246b35bb6744b047a",
+      "media_type": 6,
+      "tags": [
+        "量价因子",
+        "深度学习选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "论文解读：量化投资-动态调仓优化_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_798a797e1256510a94549cfaeafa3c65001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "前 Citadel PM：如何用 AI 重构投研流程",
+      "media_id": "wechatarticle_d3009b169cb6c0cabd4be534b6f12c8f_9f197014ae2ebffa32178a0d4be8aa49",
+      "media_type": 6,
+      "tags": [
+        "大模型投研",
+        "AI编程工具",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "QuantML-Qlib Model | FinGAT：从独立时序预测到全市场关系建模",
+      "media_id": "wechatarticle_d3009b169cb6c0cabd4be534b6f12c8f_bd00f495e0da6b8f192d2cc4b613a313",
+      "media_type": 6,
+      "tags": [
+        "大模型投研",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "Codex高频故障排查指南.md",
+      "media_id": "markdown_d3009b169cb6c0cabd4be534b6f12c8f_63c8fcc22b7a806d559c914ce9499e7f001a957977404588",
+      "media_type": 7,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "研报解读：可转债-套利策略分析_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_128f9826c2c74e3e49626bb79c73910f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "可转债"
+      ]
+    },
+    {
+      "title": "论文解读：可转债-生成对抗网络定价_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e2c8ae1784022b2b13a2f66626d111ef001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "可转债",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "技术分享：WQ-Alpha-研究工具介绍_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_ca89b1e4bdefdea20002ab43e1d2ab3a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "工具教程：CloudCode-高效用法_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_8b4c5468d7c5f0cf568e236404f3c514001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "工具分享：Cloud-功能深度解析_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e2ac71979c7228438cec547690006703001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "论文解读：量化投资-动态因子框架_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_2983cfef735265c50a26cf9f47fb1169001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "技术分享：CloudCode-约束规则解析_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c4cd52b646e27acdb61d7787285b96f3001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "研报解读：动量策略-控回撤方案_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_2a0ae1faeb572bd5d86091e7b6ed585e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "技术分享：多Agent-效率困境解析_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_0cd820dfdcf230e84425bf0174944582001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "技术精读：CloudCode-七层架构解析_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_cadd6168a0e352b13a1d1138ae29a484001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "AI工具教学：Cloud-进阶使用指南_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_73d3eb2d508de440070b95f51754473f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "科技分享：AI-第二大脑搭建_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9bac7dde630e5b8410e780aa6f446df1001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "AI工具介绍：Claude-金融代理_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d8aa09c8bdaa95bd81aebecacd51d431001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "项目分享：AI员工开源项目_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_752ba13c1ae036e55aeb0ade50b0b375001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "技术拆解：CloudCode-架构分析_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e4b980dda7d551f5f0bcc98bf69e4792001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "利托阿迪卡里的实验室思维交易法_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_ca2b0e14ab8d70c07e0ad981896cc5f6001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "教程：Cloud-本地AI知识库搭建_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_6cf93fb98222ca3610f02336e14f7ab3001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "知识库管理",
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "技术分享：Quantioften-AI量化框架_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_091b51388b8f10bbb0215b0cf3f0719a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "XALPHA：AI量化研究员——研报理解、策略挖掘与代码生成",
+      "media_id": "wechatarticle_d3009b169cb6c0cabd4be534b6f12c8f_ca08e65037c632b31a19d45f6c10e41d",
+      "media_type": 6,
+      "tags": [
+        "大模型投研",
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "行业分享：量化圈-大模型挖阿尔法_纪要.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_ff9919941d08167e46733d2bffe04a31001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "万字复盘：从模型到可用Agent，WorkBuddy的Harness工程是怎么做的？",
+      "media_id": "wechatarticle_d3009b169cb6c0cabd4be534b6f12c8f_4faea3bc4237744af75b4ef52b169683",
+      "media_type": 6,
+      "tags": [
+        "大模型投研",
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "ima 知识库使用指南.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_6cd1ee15d95b2f6272cd1b2ba08318d6001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "知识库管理"
+      ]
+    },
+    {
+      "title": "20260128-开源证券-市场微观结构系列（32）：深度学习赋能因子挖掘2.0，综合应用方案.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_8557242de9ce3146110d4559354de974001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20260128-华安证券-学海拾珠系列之二百六十四：不确定性感知因子选择驱动的高维CAE资产定价框架.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_0c0e7a9fef300706f076a5030b3b7885001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20260128-国海证券-金工因子研究系列专题1：委托挂单手数蕴含的选股信息.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_2e8215b0ea38f72b15b7a0446e916ff6001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20260127-兴业证券-基于风格因子的非线性分域训练研究—机器学习系列九.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_27dff41db165e1f626cf6499848dd167001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风格轮动",
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20260126-招商证券-风格因子轮动系列之二：五维框架下的成长价值轮动.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_dc988c10c55eff8733042b21edfff1f0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风格轮动",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20260125-国联民生证券-量化专题报告：港股财务数据处理六问及因子复现手册.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_4eb676751a2389408b6af38205b217cf001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合",
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20260125-开源证券-开源量化评论（117）：分域多策略研究，以偏股基金指数为例.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_68497c2b7728fe871cd7f1820382d0e5001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合",
+        "FOF基金",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20260123-开源证券-大类资产配置研究系列（15）：A股市场的商品投资框架.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_db8394893e8d259aab3392fd9993b153001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20260124-国海证券-资产配置专题报告：黄金定价重构——估值锚、溢价分析与路径推演.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_ccdb6250c3bf428cbb322ed526526229001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20260122-华泰证券-金工深度研究：AH同时上市企业溢价变化方向预测.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_b652a74604df82479de41880a57ec526001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合",
+        "基本面量化",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20260123-广发证券-量化基本面系列之三：业绩预告与行业表现呈现分化.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_80f3b00335e087802d688bc1600ffd20001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "行业轮动"
+      ]
+    },
+    {
+      "title": "20260121-兴业证券-择时的艺术_可识别拐点与趋势在多资产中的应用.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_757dfeaf5958a4703adfef95e5ce0fef001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20260121-华安证券-“学海拾珠”系列之二百六十三：融入趋势跟踪的风险平价策略.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_29eb39779d90ff182ae211139df0e974001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "择时策略",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20260120-华鑫证券-拥抱资产管理行业的工业化时代（上）：一个量化分析师的系统化宏观策略框架.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_be19d0bb908da4ca4945ba2f7c2b1f70001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合",
+        "资产配置",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20260120-招商证券-定量研究2026年度十大展望.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_715c977deaacc4d30d3fca86e5b0d5a6001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20260119-天风证券-金融工程：权益市场择时的四维度框架——资产定价系列之一.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_47ff549137e6ceec3befb5e7d2b24704001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20260118-长江证券-组合归因探微之一：基础归因范式及工具推演.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_ed56001d40f2e7b4724c3558688f25ce001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合",
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20260118-东方证券-以对冲配置思路应对美股黄金“畏高”.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_fc0b36f6829c3e0cc24408d48a4a6c84001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20260116-华创证券-收益差择时系列之二：如何在A股指数与恒生指数构建多空模型？.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_7247ebf2b01c3c74348b1f167e9a09b6001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20260116-华安证券-“学海拾珠”系列之二百六十二：投资者情绪能否预测时间序列动量？.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_dd2e9ba9870791fda8ce1c9295bb087f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "量价因子",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20260116-国盛证券-量化专题报告：“机器学习”选股模型系列研究（一），量价指纹模型的构建与应用初探.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_010a6609ceea1a939b6ee82ae0c138fe001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "深度学习选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20260115-长江证券-贵金属“锁仓”机制和行情的联动效应——另类视角看行业Ⅰ.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_2837639ecfec4debcf629a7d18017bbe001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20260108-华安证券-学海拾珠系列之二百六十一：虚假信息可被容忍吗？解析其对波动的影响与边界.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_c1030b828e11c1eb56cf5eef79735c5c001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20260107-东北证券-ESG研究系列之一：公司治理因子，党委会前置程序偏离度.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_eea5ed7188fc166a5e0cbe453dc2dd35001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20260105-长江证券-Smart Beta投资指南：GARP策略的新范式探索（一）.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_ae0392692f4e6a90a8e8a040ef041649001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20260105-东北证券-机器学习系列之一：mHC对Barra机器学习因子的改进.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_fccde8147be15a83545b6d3b6d908d8c001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251230-国泰海通证券-量化选股系列（一）：alpha是否可以被预测？基于PLS模型的探索.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_6d49698097049da4297decf1c4700b56001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251204-华泰证券-金工深度研究：大模型+强化学习因子挖掘.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c7cd54318a10a0ffadaf7feb7780d556001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251206-开源证券-大类资产配置研究系列（14）：权益择时的多策略框架，从宏观驱动到微观验证.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1b08a6d10ce158b8849764248abc6d27001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20251208-方正证券-专题报告：基于可微RankIC损失函数的深度学习选股策略——机器学习选股系列研究之一.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_0565ea59d9cef0c358d23dc12e3f05af001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251212-华安证券-“学海拾珠”系列之二百五十九：基于马氏距离K_Means聚类的价值_成长股分类.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_4be9de363c92de41d671c1c59b614566001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风格轮动",
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251215-华安证券-量化研究系列报告之二十五：高弹性Alpha的量化掘金，从盲区识别到策略构建.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_05d366dbd719e1922878016a580879e5001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合",
+        "多因子选股",
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20251217-西部证券-指数化配置系列研究（5）：捕捉更确定的趋势，ETF日内动量策略2.0.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_3572e31c3ffd7e42104750c2775cc299001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "ETF策略",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20251225-银河证券-银河金工可转债定价模型系列研究：条件特征神经网络对转债蒙特卡洛定价模型的改进.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b69f75026b4788133dd637dcf2d6a292001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "可转债",
+        "深度学习选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251226-华安证券-“学海拾珠”系列之二百六十：基于组合波动率与峰度的资产配置模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_ad5779e3c403f87bc3abca7f2de09eb1001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20251226-华泰证券-金工深度研究：A股择时之技术打分体系.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_47264d6aa762d8226dbc3a84aac195c9001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251230-国金证券-大模型赋能投研之十五：国产大模型编程辅助投研方案全方位评测.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_5a74a2732e8aaa5e0f5943be2e4d57bc001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "20251212-长江证券-金融工程2026年度投资策略：风格切换下的因子投资.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b60555240ee101d40dde5afe70ac1c2d001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风格轮动",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251204-广发证券-海量Level 2数据因子挖掘系列（六）：用逐笔订单数据改进分钟频因子.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d09c3f80f29776fe3e705b5c5b7c2644001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251120-广发证券-多因子Alpha系列报告之（五十五）：基于隔夜相关性的因子研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b2566ad736f02d20c48431c43308565a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20251214-中信建投-市场微观结构系列研究（一）：从分钟频到Level2的探索与发现.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_66fd5a67b630463f63fb0c55f2668b0e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20251215-华福证券-因子动量和反转特征下的动态调整思路.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b0c93298e452adbee959a7bbd12048e6001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "量价因子",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251216-方正证券-多因子选股系列研究之二十四：个股日内成交量周期性节奏刻画与“滴水穿石”因子构建.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_8e467caef0acea6cc6b05cf3e6cc8d9e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20251216-长江证券-多因子选股（二十一）：日历效应下的因子投资.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_0a66bf2a24d3c9ceecf2104ed4eab247001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251224-华泰证券-金工深度研究：基于level2数据图像的选股模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_2ad1ab712b6e5f74d61ada35c3b4efd3001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合",
+        "深度学习选股",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20251229-申万宏源-量化策略演进手记系列之一：中证500指数增强超额难度提升，传统多因子框架如何应对？.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1410029b8fcce3fcbb15543501e11076001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251217-银河证券-银河金工指数研究系列报告：A股指数体系及成分股调样效应分析.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e093b246651e517d5a44abc8ba0cb9ee001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251229-银河证券-财务基本面解析（二）：财务报表重构_利润表.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_f07c0dfc77067b682e27de265c7ae792001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251203-兴业证券-海外文献推荐系列之一百八十：西学东渐.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d8267ab7655ea257f5d3df58d9e946e9001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251217-兴业证券-西学东渐——海外文献推荐系列之一百八十一篇.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d73d5cc145701cc24ba3631d00d1d1d9001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251119-华安证券-“学海拾珠”系列之二百五十六：重审股票投资组合中的持股数量.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_91cc4f0f5712ab5dda757105536869a0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合",
+        "多因子选股",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20251103-招商证券-市场风格轮动系列：如何从赔率和胜率看大小盘.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_74d573adf321ab030e930029f8b89a1b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风格轮动",
+        "择时策略",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251128-长江证券-红利增强（二）：攻守兼备红利策略的轮动增强.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_325240e1e428e2c942a34abc1d83da35001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "红利策略",
+        "行业轮动",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251130-长江证券-神经网络因子挖掘（六）：筹码分布因子.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1fd6e8a152a8a29763969581138fd607001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "量价因子",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251110-长江证券-港股量化洞察（2）：港股通持股与资金流中的选股信息.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c4dd9be55add649c36e943a37af08e28001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "量价因子",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251113-东北证券-因子选股系列之十三：财务附注经营结构因子.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_4687b6c1c927c0de1dc6042e90a00c60001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251113-国盛证券-量化专题报告：“量价淘金”选股因子系列研究（十四），基于流动性冲击事件的逐笔羊群效应因子——“高频数据+离散化”理念的具体实践.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_768b071832cb7954dafa7cf9f4464079001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合",
+        "量价因子",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20251115-招商证券-如何找到下一个高增长机会.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_5a7856663512037997450c23bfba94cf001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251125-中信建投-“逐鹿”Alpha专题报告（二十九）——隔夜_日内异象因子及领先滞后分析.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_cff96e8b03b7884a0e426bea53d5c5af001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251121-招商证券-基本面量化系列研究之四：企业盈利能力评价指标的演进与优化.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_407a0b4b8a4ffb3623633cd2a4b3ca66001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251126-国盛证券-量化专题报告：“量价淘金”选股因子系列研究（十五），高低位放量事件簇，正负向信号的有机结合.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_2385f059d47e8ff3497a25adac5d352a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合",
+        "量价因子",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20251127-华安证券-“学海拾珠”系列之二百五十七：所有日子并不平等，通过加权历史收益理解动量效应.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1def7e2d98185dafd42156aab39efee4001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "量价因子",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251120-兴业证券-海外文献推荐系列之一百七十九：西学东渐.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9520bad1723360b72a298d6294ca57f8001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251106-兴业证券-海外文献推荐系列之一百七十八：西学东渐.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d4492022c5a9635c21f8b38363a452cb001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251103-中银国际-资产配置研究系列（七）：全球资产配置实战模型V2.0.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_2d9edb56814c0b34d5876c830f4e5388001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "量化综合",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20251104-光大证券-量化资产配置系列之一：基于收益率曲线的国债久期轮动策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_bfa1b5662d965921eb3ff4675b9eb180001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "择时策略",
+        "债券固收"
+      ]
+    },
+    {
+      "title": "20251104-华泰证券-金工深度研究：国内固收+产品的分类、特征和展望.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d9361194277246638981f8aaf929e4b6001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "债券固收",
+        "资产配置",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251111-兴业证券-港股多因子择时策略初探.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_2c6395f1e3ea64537dabc66a7e8ecf10001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251112-华安证券-学海拾珠系列之二百五十五：财报季“信息洪流”下的反常行为，投资者如何从细节转向宏观？.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_54434267278b0944951387398960afb9001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251114-华福证券-金融工程专题：基于LSTM神经网络的择时融合多因子选股策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_34fcef31296d266ccb5f49a661863f53001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "择时策略",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20251118-兴业证券-高频系列十一——流动性因子全解析：选股，择时与多策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_99fc4f41c0227029793f3e0538e06699001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "多因子选股",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20251121-长江证券-宏观预期视角下的轮动信息.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c63db13b4e67f141757e349357fd10cc001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251123-华福证券-从宏观预期到权益配置思路——普林格周期资产配置的拓展.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_04afc671d51e5c6df82d5e9cc57695fd001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "择时策略",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251123-招商证券-结合分析师预期和宏观周期的DTW相似性财务预测模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9e8ef8d5d852ed8cc2a83053e6bffe36001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251128-长江证券-金工如何看行业（一）：实际利率如何定价黄金.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_882282dcbf93ca919005e47bd1657c6d001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "行业轮动",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251125-国金证券-Alpha掘金系列之十九：基于Mamba2模型的端到端选股框架.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_f15be98a83d3635394f54872e136d055001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251026-国泰海通证券-大类资产与中观配置研究（六）：高频资金流如何辅助宽基择时决策.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_feda22a09a3448a0efa500a9fcb9ce8a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20251031-华泰证券-海外市场产品研究系列之十二：海外主动ETF市场格局与典型策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_fbae94adf7675611e7c9845ef1e4759b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "ETF策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20251029-华创证券-【专题报告】收益差择时模型：基于A股指数与恒生指数的实证.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_dc128ea61974e57f39363a3412d9b0a2001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "择时策略",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251017-中银国际-中银宽基指数定量配置系列专题（一）：风格因子动态优选策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_ea021e507e758ff1764176bf6fcba6f7001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风格轮动",
+        "资产配置",
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20251016-国泰海通证券-红利风格的择时方案.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_0707450fbaae0b12aa19a4d6b74a1a59001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "红利策略",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20251029-财通证券-基于宏观数据的资产配置与风格行业轮动体系.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e5c5b6a366ba5654c5581361bad66350001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动",
+        "风格轮动",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20251022-长江证券-复盘系列（三）：四季度是否存在风格切换.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_558f5cd9c3662e39035eb7fadfd5e124001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动",
+        "风格轮动",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20251014-华安证券-“学海拾珠”系列之二百五十一：基于状态切换信号的动态因子配置.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_f49b2be75ec971bc57d5bae296f7b563001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "基本面量化",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20251013-民生证券-量化专题报告：基于走势形态预测的股指期货T0策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e4e1ba1a5d14633e323b987764c55559001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "择时策略",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20251023-华安证券-学海拾珠系列之二百五十二：市场参与者的交易与异象及未来收益的关联.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_909db9b237e46cf7bf5c11ce6909c474001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "量价因子",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251028-华安证券-“学海拾珠”系列之二百五十三：因子溢价如何随时间变化？——来自一个世纪数据的证据.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_617fbc971a43303cb55ff8e30af752c3001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251028-中信建投-金融工程深度报告：高频流动性与波动率因子再构建.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b2b82ca1100b25b871c0d16bbc1eed4f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "风险管理",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20251021-兴业证券-西学东渐——海外文献推荐系列之一百七十七.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_123235af78a37e9fda5784d65c2e069b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "基本面量化",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250916-中泰证券-指数应用系列研究一：行业指数池构建、景气期限对比与三维组合策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_01014992994cfec6f7f5ff945ff55aae001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动",
+        "资产配置",
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20250902-招商证券-机构境内资产配置指南：宏观胜率和微观赔率视角下的定价研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b77da01000867b5a01391593bf459d52001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "风险管理",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250910-国金证券-Beta猎手系列之十三：多种类、多周期事件化的开放式择时框架.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c7d25d769f5a76fbfa7ebe77814d80eb001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "风险管理",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250917-东方证券-资产配置专题报告：股债跷跷板的成因、影响和策略应对.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_5000bc568070ad8dc80ceefb68e53c39001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250917-中信建投-金融工程深度：如何从行业轮动信号构建ETF组合.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_a12c9bc8c8df41ce29df91d38301914a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动",
+        "ETF策略",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250919-开源证券-大类资产配置研究系列（13）：商品择时及其在资产配置中的应用.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_6a89b89a11a14170c0e8e3631b86def4001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250904-招商证券-风格因子轮动系列之一：流动性视角下的市值风格轮动和择时策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1f0675e0f3e3212e92bb29787269fe16001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "风格轮动",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250924-华泰证券-金工深度研究：LLM赋能资产配置，基于新闻数据的AI宏观因子构建与应用.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_11ec4d6e139e571acbd0241dd6afdce5001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250902-华福证券-构建风格指数量化择时策略：基于估值、技术、资金流、流动性.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1e409ce518c729f372bd51eccf35d4fd001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风格轮动",
+        "择时策略",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250902-国盛证券-量化专题报告：选基因子到选股因子的转化路径探讨.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b32b9298236d012d913937cb8f8dd7e6001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250903-华泰证券-金工深度研究：港股多因子手册.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_76a0ce4c8d517e76802678d224eddbc5001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250914-华安证券-量化研究系列报告之二十四：因材施“策”，量化视角下的因子舒适区探寻与应用.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_4d86e10424c4997a209b24bff5e06edb001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "基本面量化",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250905-东北证券-因子选股系列之十二：特质波动率因子的重构.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_2e3878e9a1ec65bb1bbebc8ea4c8c24f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "多因子选股",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250922-华泰证券-基本面量化系列之五：成长因子改造手册.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_a0a743bf29bd8964f3782c0c3b28e5f3001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250929-华安证券-“学海拾珠”系列之二百五十：如何压缩因子动物园？.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1bbc1b0aa59a72c5cfb7ecf06b82b4a7001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "多因子选股",
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250806-兴业证券-机器学习系列八：MEGA_GRU，如何结合股票的时序、截面和关联信息.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e4e72b251258861f7013d3f5299f0249001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250801-财通证券-金融工程专题报告：深度学习因子选股体系.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_88509d3c48415e5fac64967b8771076e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250806-东北证券-量化资产配置系列之三：宏观因子组合及股债相关性再探索.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e1e3a613418894a7a5f4294ef11b62a0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250806-华泰证券-ETF智投研究系列之十四：另类ETF配置策略，日内趋势增强.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_498dbdfd9102b0ef4ec11dccd40c5992001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "ETF策略",
+        "择时策略",
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20250809-华福证券-【华福金工】从行业轮动到热点轮动再到 热点龙头股轮动的演绎.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_893377861329a01329145e98ab19c0ad001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动"
+      ]
+    },
+    {
+      "title": "20250811-华安证券-量化研究系列报告之二十三：让情绪“有结构”，大模型如何挖掘研报新价值.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_858d3475240e1f0d318a439e5eec69fb001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20250811-银河证券-方差分析（七）：特质收益协方差矩阵稀疏还是稠密.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c54c7c3911ab51b9e60c57fa9b6bfcb0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250827-湘财证券-A股分红及其对基差择时的影响研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9b30fbc769565ff15744f2218cf7c310001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "红利策略"
+      ]
+    },
+    {
+      "title": "20250828-招商证券-主题量化投资系列之二：基于“反内卷”的量化投资策略研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_175be09e18c64ca5c2a1b3480278b962001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250829-东北证券-机器学习系列之十：时间序列重采样与多尺度多窗口信息融合模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b58be05d3c42e399b33f7c97eb3d7e51001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250813-兴业证券-图谱系列二十：图谱在行业轮动和风格轮动中的应用研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_8efe8d39129174616e5f8655c067e499001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动",
+        "风格轮动"
+      ]
+    },
+    {
+      "title": "20250805-国信证券-金融工程专题研究：财务报表中的Alpha因子扩容与增强.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d31d15fae4557b23d630b5a51e0b3518001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250814-信达证券-风险因子及风险控制系列之二：共同风险、特质风险的计算及应用.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_7b5be1f4aeb6592b71fd48f0c424b7b9001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250805-华安证券-“学海拾珠”系列之二百四十四：异常值稳健回归控制下的EP因子有效性重估.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b3960a51de43919edab95f6f589f6e6b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250807-华创证券-【专题报告】形态因子研究初探：基于离散形态信号构建的形态合成因子.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_0bef8a02028092505a3052eba7ab3d6b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250820-华安证券-学海拾珠系列之二百四十六：基于图形派与基本面派的股市信息效率模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_2604294a1a9615672c404e66b853a70c001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250811-华泰证券-金工：以空间换时间——多目标基本面选股因子挖掘框架.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1365604e626d1de29fd7668990800e0e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250824-东北证券-因子选股系列之十一：资产负债表财务附注质量因子.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_5daa7c9d0d1a960d847c5ce7b527b9a0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250823-西南证券-因子选股系列：加权影线频率与K线形态因子.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_0c4d10ee2ed7d72e9a18541672dd2f54001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250825-中信建投-金融工程研究：筹码分布因子系统构建.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_8d7c5b5be8e0941f5bb9b5d1d9ad59fb001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250827-方正证券-多因子选股系列研究之二十三：个股日内成交量分布特征与日内流动性弹性刻画.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_6fe0f6235b18db4ed8a3baecc6194602001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250729-国信证券-金融工程专题研究：风险模型全攻略——恪守、衍进与实践.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_63c5a93ae733890e8a3b5cfd60a04675001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250731-民生证券-量化专题报告：Deep Timing，日内信息与相似度学习驱动择时.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_34809c6e4820193942b62ad6ccc74133001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250730-国泰海通证券-权益配置因子研究09：基于GRU、TCN模型的深度学习因子选股效果研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_308b267200a46ba7eec9f82956b1262b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250730-华创证券-【专题报告】华创金工基本面研究（四）：基本面因子的收益来源实证.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e9b8679d060d0dc9a92605c576353911001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250724-招商证券-基本面量化系列研究之三：基于自由现金流的投资全解析.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_51b12a0c9b58a0a988f93179866bbe5b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250726-开源证券-市场微观结构研究系列（28）：因子切割论与深度学习的结合应用.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e73642418745356f7aab682275672be7001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250723-华泰证券-金工深度研究：全球宏观对冲基金及代表性策略简介——海外市场产品研究系列之11.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_5855eae860f131298b5bdc347af5e758001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20250723-华安证券-“学海拾珠”系列之二百四十二：资产间相关性的时变与机制切换研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_326602dbeb41909660ec74e2c663f3bf001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250721-东方证券-因子选股系列之一一七：DFQ_FactorGCL，基于超图卷积神经网络和时间残差对比学习的股票收益预测模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_308d304e42bb3ffa3ad9ef1ce8518669001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250720-开源证券-市场微观结构研究系列（27）：高频成交量的峰、岭、谷信息.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_898435842a10f7505099345938a937d5001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250718-中邮证券-金工专题报告：稳定币应用场景及行业研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c048d8ade7c510b3ba812f9d0281a461001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "数字货币与DeFi"
+      ]
+    },
+    {
+      "title": "20250714-申万宏源-利率择时策略研究系列之四：久期轮动策略创新及债券ETF组合应用.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_893f4aa442745344b53f2fe97164fbfa001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "债券固收",
+        "ETF策略",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250714-华泰证券-金工深度研究：基于逐笔成交的深度学习选股模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_f7a2eabd1ee3f0264648687829d9fcd1001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250707-国信证券-金融工程专题研究：日内特殊时刻蕴含的主力资金Alpha信息.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_f81d3a8ae1309b831cdf3244455bf35f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250712-申万宏源-红利策略全攻略系列之七：从红利增长到未来高股息.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_26e4270aa569ef2dec7cff3cbc6f6dc8001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "红利策略"
+      ]
+    },
+    {
+      "title": "20250711-华西证券-金融工程专题报告：使用投资雷达把握行业轮动机会.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b0975311f4337efc847917a65354677e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动"
+      ]
+    },
+    {
+      "title": "20250710-江海证券-行业轮动系列（二）：基于景气度视角下的降频行业轮动策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e949b269128e1bdec418d69b330c717b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动"
+      ]
+    },
+    {
+      "title": "20250702-长江证券-指数复制及指数增强方法概述.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_998b64b50e0bb5e11d2c60ee1065aab7001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20250707-信达证券-风险因子与风险控制系列之一：股票风险模型与基于持仓的业绩归因.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9078c9ff98622928bb087e6fbfc80d2b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250701-中邮证券-金工专题：基于宏观经济状态划分的BL模型与ETF实践.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_11663f8ae6619bb1e57a6c00956a12d3001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "ETF策略"
+      ]
+    },
+    {
+      "title": "20250630-中邮证券-金工专题报告：基于大模型外部评价体系框架介绍.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e97bd72b8e6debf21390a0f649ba7b1f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20250625-兴业证券-基于宏观相似、动量趋势和尾部风险控制的全球资产配置研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_777d608dd5a95f0befa97e624399cac0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250626-华安证券-“学海拾珠”系列之二百三十九：基于相关性最小生成树边缘节点的分层风险平价策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_745aa424b3ab83032ca77813d6f1db85001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20250625-中银国际-中银量化行业轮动系列（十三）：中银量化行业轮动全解析.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_8a8e633e20d95fa86056a01d9164e7bb001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动"
+      ]
+    },
+    {
+      "title": "20250625-中邮证券-金工专题：基于相对强弱视角下的扩散指数择时模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_5d71d5675c7875eb94e997c8dd8c1cc5001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250624-兴业证券-Smart Beta配置策略研究——基于宏观周期与因子收益的耦合机制.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_0d246a97925d4cf923c71409fc42db6b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20250623-中信建投-“逐鹿”Alpha专题报告（二十七）：多智能体投资决策框架.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9f2844ed17c1825bdb1b58673027e440001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250623-江海证券-量化投资组合管理研究系列之（六）：指数增强的双轮优化，从基于板块分化与资金分歧的动态行业偏离，到结合超额回归的持仓数目动态调整模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_fb8a4d0e280042802243df1684ad84c1001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20250620-华泰证券-金工深度研究：基于扩散指数的全球资产配置策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_298a63185c1fc26c6fc8d3378c71c323001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250619-华泰证券-金工深度研究：技术分析视角下的利率趋势择时体系.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9ba5d1263d24c27e8b19bda7c60efa40001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "债券固收"
+      ]
+    },
+    {
+      "title": "20250620-中信建投-重构多因子选基逻辑——基于基金经理拥挤度与Alpha因子的FOF增强策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_8c435cc0a9f1b8e0208a2c2e9ba1c3de001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "FOF基金",
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20250618-西部证券-安全资产定量研究（2）：现金流指数的复现和增强.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_4f8234fdd854081a3d1436d1f66170f9001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250617-国信证券-金融工程专题研究：FOF系列专题之十，隐性风险视角下的选基因子统一改进框架.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_30aee3e4e6d69a7d10de9ceca6baae20001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "FOF基金",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250617-湘财证券-基差择时：股指期货市场有效性再探.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e61930abb2ec000fbffc2837029c394a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250617-国联民生证券-金融工程专题报告：困境反转策略，挖掘行业复苏的潜力.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b3264398c92e731964ffd126b317fb02001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250612-华安证券-量化研究系列报告之二十二：临界相变，探寻传统因子中的非线性基因.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1c278a8d52c77cd06a401f2af1c2ca9f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250612-华福证券-指数成分股调样规则全解析.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_971d0e0974bd0a62c2ea3f296a4dca1b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20250612-华安证券-“学海拾珠”系列之二百三十八：高维环境下的最优因子择时.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_ae27eece9a804bdde2679bdeaef75e27001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250611-西部证券-指数化配置系列研究（4）：进可攻，退可守，宽基指数的择时和配置.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_bf6af2fde757c0a9dc270ae42dc1afe1001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强",
+        "ETF策略",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250611-兴业证券-基本面量化研究系列之九：事件驱动视角下的公司公告Alpha挖掘.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c053cd4d7a7da5654b6fc34d19f1ab3c001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250610-华泰证券-金工深度研究：LLM_FADT，大模型增强文本选股.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_19c9d03ab339ec1cabbbfb4ab0e3835c001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20250608-国信证券-金融工程专题研究：中证800自由现金流指数投资价值分析——从现金流到“现金牛”，价值投资的新思路.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_2d699b4d125bdb29ad4d6a2a98cc0695001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20250609-西部证券-人工智能和机器学习系列研究（4）：基于动量Transformer模型的日内和隔夜交易策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d9ca865cb04adf7e853a87c507a052eb001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20250606-西部证券-指数化配置系列研究（3）：从MAA到DAA，资产配置不止均值方差和风险平价.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_dfa7899bbf1a7799a0f9db06a56fce49001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20250605-银河证券-财务基本面解析（一）：财务报表重构_资产负债表.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_6847092d1dc42de37ab4e619c38f4756001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250606-国泰海通证券-解码企业生命周期：股票投资的新范式探索.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_f7b9f2236e55c39e4721060ddda6432e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250605-长江证券-风格轮动策略（四）：成长、价值轮动的基本面信号.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e307fff9c823719a46706eb343f73930001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风格轮动",
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250605-中邮证券-结合基本面和量价特征的GRU模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_dce6443f02e404e24fd3d66b57a47d03001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "基本面量化",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250604-国信证券-金融工程专题研究：FOF系列专题之九，基金经理逆向投资能力与投资业绩.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e8ea2f3a7f5583e4cb878f876e6319d6001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "FOF基金"
+      ]
+    },
+    {
+      "title": "20250604-西南证券-量化方法在债券研究中的应用四：可转债K线看跌信号与交易增强策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_59808039fd1473382b5e7de89d772582001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "可转债",
+        "债券固收",
+        "量价因子",
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20250603-招商证券-如何基于股价跳跃行为做择时？.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_29ba6fe1b0ede4e29294cffea72ee65b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250603-华泰证券-从资产配置走向因子配置：中国版全天候增强策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_4f571872a1887bb0b71a8b62f0b8b5a2001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20250603-华安证券-学海拾珠系列之二百三十七：马科维茨模型中均值的最优收缩.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_720131f36ba692d4452259afe49cc235001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250602-华福证券-金融工程专题：固收+基金的策略图谱与业绩分析.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_0439bfc31b1faaf7b280aed4a6f6deab001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "债券固收"
+      ]
+    },
+    {
+      "title": "20250602-东北证券-盈利偏度和估值偏度因子.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_bbf015e1930b81cb03c9f44cd54276bb001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250529-华泰证券-金工深度研究：再论A股择时，多维度融合.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_14f8b13c3ebd35fd29c0bc54b67bc382001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250529-华西证券-细颗粒度量价系列之二——留存筹码比率选股因子.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_8250fec48e63100746cce0e1e78a6bed001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250529-东北证券-机器学习系列之九：Mamba_MoE，风险中性化与多模型融合.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c53f55a3c505b926a5f2b9c15129dd36001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250528-兴业证券-道由白云尽，春与青溪长：REITs全攻略（上），一二级市场、持有人结构、打新、量化策略与产品.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_eb8bce14cae08dfb8121f84306578e3c001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250528-华泰证券-金工深度研究：ANS，让优化器学会远离噪声交易.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b6ebdfe942b96ae3dda1459fe7e2305c001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250528-兴业证券-公募新生态下，如何打造面向未来的量化体系.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_5bb679aa79f89f413386f23a6c7e2d1e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250527-东方证券-因子选股系列之一一六：Neural ODE，时序动力系统重构下深度学习因子挖掘模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_381b443f55deaf8dae2fadcd370c2fd9001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250525-华泰证券-金工深度研究：基于趋势和拐点的市值因子择时模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e87f3eecb3262028fbd8e0ae849766d2001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250523-西南证券-因子选股系列之六：基于历史K线形态的因子选股研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_39f88f755ac10f01839cbc7e8200be5b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "择时策略",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250519-江海证券-江海潮涌，星辰引航：量化因子掘金系列（五），OpenFE驱动下的多因子融合实战.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b4396c29259a5660e18536c1120671db001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250521-华安证券-“学海拾珠”系列之二百三十六：基于层级动量的投资组合构建.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_50ebdd346370c293c858a25724174af7001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20250516-华创证券-华创金工基本面研究（三）：估值因子研究—拙能胜巧.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_da88f52e97aba0c53ee322752768c5f0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250514-国盛证券-量化专题报告：“量价淘金”选股因子系列研究（十二） ，“高频数据+离散化构建方式”在因子研究中的重要性.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_78893bb7afeaf59ee67508f6071f26b0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250514-国泰海通证券-深度学习如何提升手工量价因子表现：利用深度学习解释现有手工选股因子残差方案与实践.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_4df1995413311e9e23ea7e43d2ab7d82001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250514-国泰海通证券-大类资产与中观配置研究（五）：从涨停板、_打板策略_到赚钱效应引发的情绪择时指标.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c9aa27f75a6f095fc58f211326971730001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250514-华安证券-“学海拾珠”系列之二百三十五：新闻公告与短久期溢价.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_cc7fb57c525fae74c408a905c1eb14dc001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250509-浙商证券-AI赋能基金投研系列之二：业绩基准修改，方式、效果与启示.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_37b02cdbcfe9033c0881ca3a1166b896001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "FOF基金",
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20250508-民生证券-量化专题报告：日内“动量脉冲”与股价过度反应的精细刻画.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c2a3df58eb140746f98229b29b7f8e69001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250508-华安证券-学海拾珠系列之二百三十四：利用强化学习和文本网络改进相关矩阵估计.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_ee29818c94748949efd1128949856f85001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250508-兴业证券-图谱系列十九——高频动量溢出因子构建.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_19e5ad222ae3e1776cbbc16a428f6f1a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250507-东方证券-因子选股系列之一一五：DFQ_diversify，解决分布外泛化问题的自监督领域识别与对抗解耦模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_770afd68e8e1858b25fc53528559a9af001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250506-民生证券-量化专题报告：深度风险模型与强化风险模型的构建及组合优化.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_8ad9611cb5d58af819e609228b2993be001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250425-国金证券-大模型赋能投研之八：拥抱MCP，Trae代码能力与赋能投研评测.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d3d24de5ccbb53e700d96cefc3b7ae1b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "20250429-长江证券-机构洞察系列（二）：解码ETF机构投资者画像.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_da6927198337762a320238c78509a145001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "ETF策略"
+      ]
+    },
+    {
+      "title": "20250420-东方证券-因子选股系列之一一三：时点风险模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_4a7e5197abf397e089f6f85c9e0f9aae001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250424-华创证券-【点评报告】形态学研究之十五：形态学在ETF轮动上的研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_726e3beba80dd5423c7c4bdeae161eba001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "ETF策略",
+        "行业轮动"
+      ]
+    },
+    {
+      "title": "20250419-国联民生证券-行业轮动系列7：加入羊群效应因子显著提升策略绩效.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_05b86dfe742bf57d776bc4790036231c001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动"
+      ]
+    },
+    {
+      "title": "20250418-东方证券-资金动向揭秘：ETF投资者持仓变动全解析.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_11d2867ad5e265a9f77a16d28533fd37001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "ETF策略"
+      ]
+    },
+    {
+      "title": "20250416-民生证券-量化专题报告：威科夫点数图的绘制与应用，股票涨跌空间判断.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c31ba976381734b41419c47f5c0c9def001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250417-开源证券-开源量化评论（108）：筹码结构视角下的动量反转融合.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b2aa349046cc0aa7535825aaa7b81774001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250415-国信证券-金融工程专题报告：哪类ETF的机构投资者占比在提升？—穿透算法下的ETF机构持仓行为分析.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c5e77ce031752dcefb95474ff29e401d001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "ETF策略"
+      ]
+    },
+    {
+      "title": "20250416-华安证券-“学海拾珠”系列之二百三十二：资产与因子风险预算，一种均衡策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_0114a604ec75ff2dfe0029dabe856d60001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20250411-民生证券-量化专题报告：可转债的归因、估值、配置全解析.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e650761df064d0dd5902d205699a3cdf001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "可转债"
+      ]
+    },
+    {
+      "title": "20250414-国泰海通证券-量化技术分析系列之三：如何量化股价所隐含的风险.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_63286334dcac09a1ee846185cf20e7cd001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250411-长江证券-资产配置（二）：风险预算风险平价模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_3e2b5f2bce12bc66eca9d29c09e7beef001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20250411-国盛证券-量化专题报告：A股“现金奶牛”策略。解构自由现金流中的alpha.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_fb1147ddb9e1f4c36a8bcd9f6036ca59001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强",
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250410-东方证券-因子选股系列之一一二：ADWM，基于门控机制的自适应动态因子加权模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_0f099b7f3c41d9a4b5ee15db6f5662f7001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250407-申万宏源-AI辅助投研深度案例系列之二：大模型赋能情绪、政策指标构建.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9f9b11cc75d257428425c7fac21d484c001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20250409-长江证券-多因子选股（二十）：因子投资新时代.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_08805e01eef8dd3a10f21eba00f0ccbc001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250331-华泰证券-金工深度研究：基本面量化的当下和未来，策略篇.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_363d838abf86c0ebde49d5215da8b1c9001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250405-国金证券-Alpha掘金系列之十六：基于概念文本相似度聚类的组合优化方案.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_52f7799856b1d21b67ffe1fa44ac4564001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20250327-江海证券-可转债研究系列之（二）：应用遗传算法构建的可转债策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_dbb4815bfd8d7907b3a1ef9c2131829f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "可转债"
+      ]
+    },
+    {
+      "title": "20250326-华安证券-“学海拾珠”系列之二百二十九：分解动量，被遗忘的成分 HTP.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_82102af407bb4e51f6e102afec405b8d001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250326-中银国际-中银量化行业轮动系列（十）：如何基于资金流构建行业轮动策略？.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e8269c6c20e1b51e54b732300daf27a0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250324-兴业证券-机器学习系列七：基于树模型的分组优化与风格约束改进.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_61279317cebb5716e7aebdef7fa483c5001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250321-华泰证券-金工深度研究：多角度改进高频量价选股模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_2ce2b8b478d98cf958d8c01e20eb8d09001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250321-长江证券-神经网络因子挖掘（四）：因子风格暴露与标签中性化.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_7e759c827b1ea3dd5479e2e2e4f7e7c2001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250321-信达证券-深度学习揭秘系列之三：用DeepSeek优化价量因子.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_66b2026c8e72bb6f6cab6f3547f87e99001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250320-华安证券-学海拾珠系列之二百二十八：基于树模型的有效前沿扩展.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_f49a77a8ddf3ab78082bedbcdc70d71b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250317-西南证券-量化配置研究系列六：基于产业链和交易结构的豆粕期货择时框架.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_8de004b772e629789233909422adc2f1001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250317-华创证券-【专题报告】流动性因子研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c1f14b6103b1f5fa7f8975cae1d6ee0e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250316-国泰君安-量化择时研究系列03：风格指数如何择时，通过估值、流动性和拥挤度构建量化择时策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_a341aaa6380b3782a9044f247db4cea7001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强",
+        "择时策略",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250315-东北证券-量化资产配置系列之二：多资产相关性研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c85f7436b6d41d31a2cf76c8af40317f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20250312-方正证券-专题报告：多因子选股系列研究之二十二，股票舆情热度的反转效应与“热点反应”因子构建.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_af8c3c74f3928c35d424998af14761f0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250311-西南证券-量化方法在债券研究中的应用三：可转债K线技术分析与K线形态因子.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9ade35c16614bdda44f9761ef3327ffe001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "可转债",
+        "债券固收",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250310-海通证券-如何评价因子最合理？——不同因子绩效方法与因子动量组合比较.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_a869a182897f71ba4e627c36c23a63d4001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250309-东北证券-SmartBeta系列之一：自由现金流策略分析与组合实践.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d5dd76d86c58185695d1651bc941822b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250304-长江证券-机构持仓（十九）：机构持仓因子修正及指数增强策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_49566d1f05ad97bebbfc916dad47a5e8001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20250228-民生证券-量化专题报告：ETF的聚类优选与热点趋势策略构建.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9fb85df88918e6243fb40a43332b4ab8001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "ETF策略"
+      ]
+    },
+    {
+      "title": "20250228-江海证券-可转债研究系列之（一）——基于传统双低策略的优化.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_587848f47da2106716049f0783c0cb66001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "可转债"
+      ]
+    },
+    {
+      "title": "20250228-华泰证券-ETF智投系列研究之九：A股核心宽基指数及ETF筛选.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_7cd38e0dcfcd20f25055bf781934a324001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "ETF策略"
+      ]
+    },
+    {
+      "title": "20250228-东北证券-机器学习系列之八：融合订单簿信息的深度学习选股模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_acdc694e768e97520f4d7216db06fa73001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250226-国盛证券-量化专题报告：“量价淘金”选股因子系列研究（十一），基于趋势资金日内交易行为的事件驱动策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_cbec11e3c2f472c24e6bb8e8760022ee001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250226-华泰证券-深度研究：大模型辅助编程手册.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e669617115d453634984bf794dda59d3001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "20250226-华安证券-学海拾珠系列之二百二十五：贝塔异象的波动性之谜.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_6a647bd94e48a75367a8841164197377001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250225-招商证券-基于股价跳跃关联性的选股策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_f685d92212050c91d5d954c1c2a62ac5001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250224-天风证券-如何利用大语言模型辅助投研：方法和路径.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1f3d734237bc6b5d93bb122ea40d82c2001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20250224-华福证券-结合情绪预测模型的价量选股思路.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_f8128622a791cadae7ecf2525f952466001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250221-华福证券-科创板选股思路：剔除低预期高波动的趋势捕捉策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_c602ae5fb0ac154400a0dcfe92d4a876001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250221-华泰证券-与时偕行：AI模型如何应对数据漂移.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9f58151d1df2a480437fa521021c0c65001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250218-招商证券-AI大模型在投资研究中应用及未来趋势.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_6b88ce5793e0b73e6fc65d2d39c40b39001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20250220-国盛证券-量化专题报告：利用多资产生息策略穿越资产周期——多策略矩阵系列之一.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_81b27b08f91d40fb886e4d8e394c3f24001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20250218-国金证券-量化漫谈系列之十五：DeepSeek主动投研全流程效率提升方案.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_ac73aad39692249e7f21e37fc8af6904001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20250218-东方证券-因子选股系列之一一一DFQ_FactorVAE_pro：加入特征选择与环境变量模块的FactorVAE模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_3572d59c20ea7a8400c6db802c5b7530001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250217-方正证券-专题报告：DeepSeek在投资研究工作中的应用初探——DeepSeek应用系列研究之一.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_fa6810563f00e71bcc988f608bfa561d001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20250214-华福证券-金融工程专题：风格强弱势区间中行业K线形态的运转逻辑.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_597c2ed5b52494f00c351497523c48ac001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风格轮动",
+        "行业轮动",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250211-西部证券-指数化配置系列研究（2）：行业动量策略的CTA思维.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_4a169441c35422cfd77e138d47599685001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强",
+        "行业轮动"
+      ]
+    },
+    {
+      "title": "20250211-国盛证券-量化专题报告：“量价淘金”选股因子系列研究（十），订单簿资金流因子簇的构建与生产加速— —基于Memory Map的分段读取性能优势.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_43cd7180b04cdff8f8600d559e557fd5001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250206-广发证券-量化可转债研究之八：可转债定价研究，考虑赎回、下修及回售条款与退市、信用风险.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e82087c449b6a0856f4b5ae3d4003d82001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "可转债"
+      ]
+    },
+    {
+      "title": "20250207-中银国际-中银金工多因子选股系列（十一）：基于公募重仓的“黑白马股”因子专题（优化版2.0）.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d73ccd9bc49f48fd584023c8a18e3fa3001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250205-华安证券-学海拾珠系列之二百二十二：基于语境的财务信息解读.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_625d8ace7c5ee08efe2680f980cc4356001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250127-民生证券-量化专题报告：深度学习如何自适应市场状态以提升模型稳健性？.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_3335b22a4a3f36db3a34bfe7a2a46392001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250127-西部证券-风险模型及组合优化系列（2）：Barra（CNE 6）长期投资风险模型的复现及应用（下）.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_04de0b9ddfd444949f8f98897a579b9a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20250123-长江证券-机构持仓（十八）：投资者重仓偏好及机构持仓因子构建.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9e24bcb56258cdc10ede0d194f8a0ab2001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250122-西部证券-风险模型及组合优化系列（1）：Barra（CNE 6）长期投资风险模型的复现及应用（上）.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_6dda883e05d4fd59c205e983035c9bbf001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20250121-民生证券-量化专题报告：资金流潮汐与“引力场”因子构建.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1596dd15ae87d7c2f228ae31b71f6dd4001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250119-国金证券-Alpha掘金系列之十五：基于OpenFE框架的机器学习Level2高频特征挖掘方法.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1042c6f76514804266b70326758399a3001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250119-兴业证券-海外文献推荐系列之一百七十三：西学东渐.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_0853cf741c4d45b6f637cce5270ac6de001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量化综合"
+      ]
+    },
+    {
+      "title": "20250118-广发证券-深度学习研究报告：股价预测之多模态多尺度.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_18083921e0b727d22af29461bebcbc40001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20250116-国盛证券-量化专题报告：基于深度学习的短周期量价风控体系.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_03688d99caf0b4f175f67442512022b2001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股",
+        "风险管理",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250109-华安证券-学海拾珠系列之二百一十九：模糊性会引发处置效应吗？.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b3e6293e612caf2e0237745e65cde4c8001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20250109-信达证券-“破局”之策略篇：Smart Beta可以有哪些创新，兼谈如何让组合更“聪明”.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_9e7d457aaa3398159c963c63d05f767b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20250107-国盛证券-基本面量化系列研究之三十九：量化分析报告，寻找成长中估值不贵且库存有望底部反转的行业.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_5307a90ec17dbb7e3d4a988d53e77604001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "基本面量化"
+      ]
+    },
+    {
+      "title": "20250107-中银国际-中银金工多因子选股系列（十）：基于公募重仓的“黑白马股”因子专题.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_bd179e5305162c294bb587f6500744fc001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20250106-海通证券-大单因子的时序预测效果：大资金流向是否有预测效应？.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_49becc902aeb01d1923c86de8a807c58001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20250106-国联证券-金融工程专题：基于Barra_CNE6风险模型的基金仓位与行业预测.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_51cd6b992de90c9f5b47a42674e83275001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20241231-开源证券-市场微观结构研究系列（26）：资金流与交易行为，因子失效的原因与讨论.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_74d083b7ba9de2db0ac4f5fb1c068965001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20241230-渤海证券-金融工程专题：ETF的筛选分类与轮动模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_bbc32db46b9c0774a91fe4b14bced73f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "ETF策略"
+      ]
+    },
+    {
+      "title": "20241230-国金证券-量化漫谈系列之十三：基于大模型实现对话式自动编程_Cursor使用指南与实战.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_a2137eb52dfd0c8b703a289828f7c23e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研",
+        "AI编程工具"
+      ]
+    },
+    {
+      "title": "20241228-银河证券-方差分析（六）：多因子与随机矩阵组合优化对比.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_25441cafcaeb4e0a69629a460a0001dd001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "风险管理",
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20241228-国盛证券-量化专题报告：中国经济六周期模型与多资产策略应用.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_ef1cc383e44eb1a407dfc71ff00bb14b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20241224-国金证券-金融工程专题报告：高频因子跟踪，ChatGPT o3模型重磅发布，推理大模型时代来临.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_558a52d4f80d625e9926a16305b3087f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20241224-华安证券-量化研究系列报告之二十一：ETF资金流透视，被动化浪潮下行业与个股的演进.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_89636f1970a30cc3a3e8037c0c0c6178001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "ETF策略"
+      ]
+    },
+    {
+      "title": "20241223-长江证券-多因子选股（十九）：因子合成的动量到反转_从多策略配置反推多因子合成.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_61d320a428df32d2e5004aa26032c5e1001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20241220-银河证券-方差分析（五）：矩阵收缩与风险估计准确性.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_f7ab83c25f45a8310a52148665cdd2ac001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20241220-银河证券-方差分析（四）：含噪声协方差矩阵组合优化.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_bbd6807320b11fc90500e253c1c4a6f0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风险管理",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20241218-江海证券-行业轮动系列（一）： 截面回归下的中观行业轮动策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_8554a479d33ee77da1143736ac53da05001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动"
+      ]
+    },
+    {
+      "title": "20241218-长江证券-风格轮动策略（一）：大小盘的趋势与周期.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_7c4a7bd420f4d28b7ef7b1543e07f3e0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "风格轮动"
+      ]
+    },
+    {
+      "title": "20241217-华泰证券-金工深度研究：红利崛起，Smart Beta的冬日暖阳.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_160571e21d993b2c606051aab265fd25001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强",
+        "红利策略"
+      ]
+    },
+    {
+      "title": "20241216-招商证券-“青出于蓝”系列研究之九：基于分钟数据的价变共振因子.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_700daaa111ec450fccdcb02ec4e0fcc1001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20241212-华福证券-捕捉情绪拐点：衍生品市场指标如何驱动权益投资.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_dda95bb76330e7a9fa466241dca00ee6001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "风险管理"
+      ]
+    },
+    {
+      "title": "20241216-国金证券-主动量化研究之三：ChatGPT思维链推理机构调研选股策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_061c4ca976db09f349efbad5c9fcc25e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "大模型投研"
+      ]
+    },
+    {
+      "title": "20241214-国泰君安-主动量化研究系列之一：多视角打造事件驱动策略库.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_e5930aa6e2d5bec89cfcdaec59b93898001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20241209-招商证券-技术择时系列研究：结合改进HHT模型和分类算法的交易策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_53d7017e7065a8d848b6ffdcc01dadfa001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略"
+      ]
+    },
+    {
+      "title": "20241212-华安证券-学海拾珠系列之二百一十六：国际股票市场中的因子动量与价格动量.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_3ae4ac01db66a40872b505c6400c83fb001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股"
+      ]
+    },
+    {
+      "title": "20241212-华创证券-AI+HI系列（6）：基于样本加权与风格约束，对端到端模型泛化性的思考与改进.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_46042aa738ea54ca601d8b149f749342001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20241208-华泰证券-金工专题研究：强美元环境下如何进行资产选择？.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_d22aee6425d2878c40985014ccc4bb4a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20241209-开源证券-大类资产配置研究系列（11）：行业轮动3.0，范式、模型迭代与ETF轮动应用.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_4157cde92fce161dd62a1146155dd8ed001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动",
+        "ETF策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20241204-华安证券-“学海拾珠”系列之二百一十五：基金中的策略背离、竞争与资金流动.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b604dfdb02e0eca23fc5e0885fb3841b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "FOF基金",
+        "量价因子"
+      ]
+    },
+    {
+      "title": "20241206-华泰证券-金工深度研究：中国PPI的Nowcasting与通胀敏感型行业轮动.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_b13c45705c2978b050b6456386a4d481001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "行业轮动",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "20241204-国泰君安-数量化专题：基于宏观超预期状态的行业配置策略.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_1d63e71a24e9444cba395a8b7548c091001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "资产配置",
+        "行业轮动"
+      ]
+    },
+    {
+      "title": "20241203-东方证券-因子选股系列之一一〇：ABCM，基于神经网络的alpha因子和beta因子协同挖掘模型.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_39021c80589becc061e6dfe33b98f86f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "多因子选股",
+        "深度学习选股"
+      ]
+    },
+    {
+      "title": "20241203-财信证券-金工数据体系研究：风格、产业、地域指数体系大梳理.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_60e3af0704f3a0fd3a99861e8787646b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "指数增强"
+      ]
+    },
+    {
+      "title": "20241203-华创证券-形态学研究之十三：形态学在ETF上的择时研究.pdf",
+      "media_id": "pdf_d3009b169cb6c0cabd4be534b6f12c8f_302dc8a952a5ebc0f1231449cfb837ed001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "ETF策略",
+        "择时策略"
+      ]
+    },
+    {
+      "title": "周金涛经济周期研究报告索引.docx",
+      "media_id": "word_cls1_d3009b169cb6c0cabd4be534b6f12c8f_07b944279aedf8424b376796353e4ca9001a957977404588",
+      "media_type": 3,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "2016-01-18 大宗商品周期研究-大宗商品价格波动四周期嵌套模型的构建  周金涛.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_67db4893a8273018a6dcbf1080695bfa001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "2014-06-16 三周期嵌套-理论篇7 投资时钟：周期与结构 周金涛.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_f30b96aa598d8b70a0a5e79a3e8319aa001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "2013-05-20 三周期嵌套-理论篇6 周期动力模型在中国的实践-周金涛.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_60e43564317dbb0717868c4f80969625001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "2013-05-20 三周期嵌套-理论篇5 周期动力模型与熊彼特周期理论 周金涛.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_ecdd0e4a54d18465b443f076c1e3bdc5001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "2013-05-16 三周期嵌套.理论篇4 周期嵌套的实证研究 周金涛.PDF",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_0d72c93a316b33b58af9e6427deeed3b001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "2013-04-25 三周期嵌套-理论篇3 经济周期的识别 周金涛.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_6e0ee339dcb8c0ed52e108c0baa743f8001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "2013-04-24 三周期嵌套-理论篇2 从熊彼特到罗斯托 周金涛.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_ccb65888df2c1827ca5ebab7f64e1e63001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "2013-04-23 三周期嵌套-理论篇1 经济周期综述：我们为何选择熊彼特？-周金涛.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_4528263b528093b205e893557b8cad85001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "12-8-17 房地产周期01 中国的房地产周期.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_9eb55087ca2d48bd47cb8b82574b90b7001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "12-12-20 房地产周期03 美国库存周期及建筑业周期.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_514ba037e5ce386622adf16ffdea17fd001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "12-10-23 房地产周期02 需求波动、经济周期与增长中枢--二论房地产周期.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_2b5745b55e359cdcac1dd34786d133b0001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "16-09-05 康波10  策略深度：康波中的房地产周期研究 周金涛.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_eea2fe4e159078def858f9194c235bde001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "16-08-16 康波09  当前黄金的配置意义：康波体系下的黄金价格 周金涛.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_b2dc94b48aaea245844b19e6076fd7c9001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "16-05-13 康波08 周期需要更淡定-周期真实义之三.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_2b78fb92d93ff6330e2cbdf0e1863e68001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "16-04-15 康波07 周期即人性-周期真实义之二.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_ef2d4df18730880caf61079a856bcf9f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "15-9-16 康波05 康波中的价格波动.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_738d672054aa00fbab53640af3b1db35001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "16-03-14 康波06 过程与系统-周期的真实义.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_9e3bf3a833b72a640c5c109dc3a4b49e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "08-11-20 康波04 走向成熟--罗斯托理论、长波与中国的工业化扩散.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_240b0f63470711b9444094212daba154001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "08-6-25 康波03 资源约束、信用膨胀与美元币值——长波衰退中的增长与通胀(定稿).pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_f6291c377c77f5e164f8df85732ebb75001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "07-11-22 康波02  国际化博弈——从升值与通胀的关系中演绎2008.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_9845315b855f9e8c105acd1f6982dc54001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "06-4-12 康波01 色即是空——世界经济的共生模式与国际资源价格调节新机制.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_925f2f73fda10fafbd8c13b5574772cf001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "16-1-05  配置06  2016大类资产深度：再轮回与再平衡.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_51d2147c9fc7db1792cf4e215361c80e001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "15-6-09 配置03 改造美林时间钟-全球大类资产配置框架研究之一.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_bebebfe54e27ef0af1ebfd54ccd87be5001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "15-9-25 配置04 策略深度：宿命与反抗--未来3年全球周期和大类资产配置.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_20e52305790dbb89c6c8acc6acb5759a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "15-6-09 配置02 策略简评：全球变局—关于三季度的大类资产配置和A股趋势.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_bea2e65b7ac714664cd2cc340212072a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "15-11-30 配置05 策略简评：2016——为资源而战.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_4467894baf321638fab951bd2c8a5e4c001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "11-12-15 配置01 美元破百 冲击中国.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_06f0017c628a96cea288729e937ee09f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "13-9-04 中周期02 站在系列（2）：转型期中国固定资产投资研究.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_c8ea00d0b998dadf601cfb48d0db324f001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "11-2-18 中周期01 策略：工业化、中周期与主导产业演进.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_f06be585ff7f3d1210dc546ce589db2d001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "14-9-10 库存周期03 等待重归周期系列（3）：库存周期下行时期的景象--周期、价格、政策选择与股票市场.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_01c310b243e0008216b1270074a3b9b9001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "15-11-03 库存周期04 中国经济即将触底-以产能周期和库存周期的逻辑.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_6eff2eb77e70f0650dbee8f81e459a97001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "12-07-16 库存周期02  策略：穿越2012之周期篇（1）：中周期第二库存周期研究.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_98a5a77a22ca8e775b083f7340554c8a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    },
+    {
+      "title": "11-3-01 库存周期01 《结构主义的演绎》第2篇：化蝶——突破库存周期.pdf",
+      "media_id": "pdf_cls1_d3009b169cb6c0cabd4be534b6f12c8f_64c9539a37126d9968eeb355ac786f1a001a957977404588",
+      "media_type": 1,
+      "tags": [
+        "择时策略",
+        "资产配置"
+      ]
+    }
+  ]
 }
