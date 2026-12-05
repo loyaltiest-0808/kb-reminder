@@ -217,8 +217,11 @@ def scan_untagged_items():
     file_items = [item for item in all_items if item.get("media_type") != 99]
     print(f"   文件数量: {len(file_items)} 条")
 
-    # 扫描成功即同步索引，确保新增内容及时进入随机回顾池
-    sync_kb_index(file_items)
+    # 仅扫描成功且拿到数据时才同步索引（避免失败时把索引覆盖成 0 条）
+    if scan_ok and file_items:
+        sync_kb_index(file_items)
+    elif not scan_ok:
+        print("⚠️  扫描失败，跳过索引同步（保留既有索引）")
 
     untagged = [item for item in file_items if not item.get("tags")]
     print(f"   未打标签: {len(untagged)} 条")
@@ -392,6 +395,9 @@ def sync_kb_index(file_items):
     - 电子书（tags 含「书籍」）不纳入研报回顾池
     - 返回新增条目数
     """
+    if not file_items:
+        print("⚠️  无文件数据，跳过索引同步（保留既有索引）")
+        return 0
     try:
         old_ids = set()
         if os.path.exists(KB_INDEX_FILE):
